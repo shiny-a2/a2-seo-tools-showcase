@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-13
+
+Added a review preview for search opportunities in A2 Workspace. A local report groups evidence by page and search term, filters incomplete inputs and flags gaps in catalog coverage. The office uses fictional data so the team can practice revision and approval without exposing search records.
+
+Local Chrome checks covered mobile and desktop layouts in both color schemes, keyboard interaction, reduced motion and a fallback without WebGL. Separate report checks covered duplicate records, missing metrics and site boundaries. No production publishing, model usage or measured ranking or sales outcome is claimed.
+
 ## 2026-11-11
 
 Expanded the editorial seed map for 15 priority watch brands, separating category shopping intent from article topics. Follow-up copy updates on five category pages cover model comparison, women's selection, authenticity checks, service questions and product-specific specifications. Existing articles are linked where they answer a separate question. The text avoids unsupported dealer, warranty and origin claims.
