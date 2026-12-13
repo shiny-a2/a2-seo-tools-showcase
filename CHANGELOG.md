@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-14
+
+### Workspace 0.6.8 preview
+
+Added a shared-contact rehearsal in Persian and English. Reviewers can see the effect of a decision before confirming it. The member can check a receipt while the purchase history and credit stay private. Tested with synthetic records in separate browser sessions.
+
 ## 2026-12-13
 
 ### Workspace 0.6.7 preview

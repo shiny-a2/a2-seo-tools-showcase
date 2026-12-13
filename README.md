@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+A bilingual exercise now covers contacts shared by several people. A reviewer can decline a proposed link or reopen the decision. Members see a receipt without exposing another person’s purchases or credit. The exercise uses synthetic records.
+
 In the local office preview, reviewers can select a desk, inspect a sample report and open its receipt. Returning restores the previous report filter. The desk offers daylight and dusk lighting, and the same actions are available with 3D graphics turned off. Reviewers can pause monitoring while a report loads.
 
 In the Persian year-end exercise, reviewers can follow a pending reservation through midnight and see which gift credit expires. The sample cash and refund balances and the member’s tier stay visible for comparison.
