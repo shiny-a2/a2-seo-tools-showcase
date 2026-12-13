@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.2 preview
+
+Linked a sample lead to its follow-up in two independent trial offices. Each office keeps its own evidence even when the incoming number matches. An open draft stays with the manager until an explicit handover.
+
+Checked repeated delivery, interrupted writes and recovery. The Persian and English views were exercised in light and dark themes at desktop and mobile widths in Chrome. This review used synthetic records and an offline source.
+
 ### Workspace 0.6.1 preview
 
 Made referral promises and follow-up assignments easier to verify. Two competing invitations and a subsequent change of terms now have repeatable fictional examples. The trial also shows how repeated lead receipts and overlapping requests from a person and an assistant resolve to one task.
