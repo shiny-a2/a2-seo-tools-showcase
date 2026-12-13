@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.13 preview
+
+- Added a practice follow-up with explicit permission, editing and withdrawal. A receipt check lets the reviewer resolve a missing reply without repeating the request.
+- Tested the local preview in Persian and English with desktop and simulated phone input. Expired permission stays inactive after recovery. Conflicting receipts require review.
+
 ### Workspace 0.6.12 preview
 
 - Keep an unsent question in the current visit so reviewers can look at a desk before finishing their request.
