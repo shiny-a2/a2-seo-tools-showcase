@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+A desk interaction now waits for the updated view before accepting a tap. Reviewers can also open two sample illustrations, rule out a material and reduce a budget. A practice handoff keeps the assistant from answering an older question after the operator returns control. These checks used local examples and simulated mobile touch.
+
 Reviewers can now compare two sample inventory lists and open each missing item from the manager summary. An absent item stays marked unknown. A recorded zero is shown separately. The same flow works in Persian and English, including a bookshop example that distinguishes different editions.
 
 The new preview opens a sample room for authorized reviewers. Its lighting, clock and reading lamp follow the viewer’s device time. A lighter view keeps cases and receipts available without 3D. A bilingual sales exercise also lets reviewers change a shopper’s budget and check that a second channel needs permission to see the revision. Tested locally with synthetic data. External access and a physical phone check remain pending.

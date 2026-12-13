@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.11 preview
+
+- Improved desk motion and checked that a tap during a view change cannot open the previous case.
+- Added a bilingual comparison with two sample illustrations and revised preferences. Older replies stay paused after a human handoff. Tested locally with fictional examples. External access and phone verification remain pending.
+
 ### Workspace 0.6.10 preview
 
 Added an inventory comparison to the office. Two lists of the same size can contain different items. The report now shows exactly which items need review and keeps incomplete data from being mistaken for a stock change. Tested locally with synthetic records in light and dark themes on desktop and phone-sized browser windows.
