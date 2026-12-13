@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+A bilingual review panel lets a team rehearse a credit transfer with sample data. Reviewers can see how a small discrepancy stops the transfer and confirm that the original gift balance and reservation stay intact.
+
 The local Club preview shows how a branch receipt and an online order can describe one purchase. Reviewers can load them in either order, see when evidence is missing and trace the single reward after both records match.
 
 A local CRM exercise now shows who owns each follow-up and when responsibility changes. Repeating the same sample lead keeps one task. A manager can assign an open draft to a new operator while preserving the original record.

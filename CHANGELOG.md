@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.4 preview
+
+The local Club preview now compares a temporary balance with the original and shows the result after rollback. A fictional example introduces a one-rial difference to demonstrate when a transfer should stop.
+
+Checked repeated requests, interrupted saves, recovery and desktop and mobile layouts in both themes. All test records were synthetic. Live transfers remain outside this preview.
+
 ### Workspace 0.6.3 preview
 
 A bilingual exercise follows one fictional purchase across a branch and a web shop. Repeated receipts keep a single reward. A separate example shows how an amount discrepancy puts the case on hold for review.
