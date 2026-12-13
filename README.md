@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+A second sales experience is now available in the local trial. A shop can select sales, support or both, preview answers from a limited catalog and review one combined rate. A separate activation step lets a reviewer test replies and human handoffs. A quality view highlights missing evidence and distinguishes a proposed fix from a verified outcome.
+
 A Persian or English request can start with the problem the customer wants solved. The local advisor asks about scope and permission, checks whether the existing desk can do the work, and shows the cost of a skill change across a full shift. A bookstore example keeps different editions separate. A reviewer can inspect a proposed assignment before opening any records.
 
 The store preview lets a team choose a site support specialist, add optional skills and see the combined hourly estimate before accepting a sample agreement. Two fictional accounts use the same flow with independent budgets and report access. A read-only view lets a reviewer trace a reported change back to its evidence and see which measurements are missing.

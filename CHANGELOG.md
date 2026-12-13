@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.5.0 preview
+
+Added a sales and support trial alongside the team advisor. A shop can compare skill costs and test evidence-based answers before activating the sample channel. A quality dashboard helps reviewers spot missing information and follow a correction through testing.
+
+A controlled example reproduced a stale price and confirmed that the corrected answer uses the price in effect when the question was asked. Checks covered independent trial accounts, repeated actions, both color schemes and mobile-sized and desktop layouts. The trial uses synthetic shop data. Live channel activation and production use remain outside this release.
+
 ### Workspace 0.4.0 preview
 
 Guided intake can now reuse an existing desk, suggest a skill upgrade or explain a gap. The Persian and English trials show a shift estimate and an optional spending limit before a sample order. Short-lived quotes, separate installation and read decisions, and a manager plan make the first task easier to review.
