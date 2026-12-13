@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+You can start a question, visit a desk and return to what you were writing. The field and selected text stay in the current visit. Switching offices or reloading clears them. The updated room also keeps the camera return steady as the window changes size. Verified locally in Persian and English.
+
 A desk interaction now waits for the updated view before accepting a tap. Reviewers can also open two sample illustrations, rule out a material and reduce a budget. A practice handoff keeps the assistant from answering an older question after the operator returns control. These checks used local examples and simulated mobile touch.
 
 Reviewers can now compare two sample inventory lists and open each missing item from the manager summary. An absent item stays marked unknown. A recorded zero is shown separately. The same flow works in Persian and English, including a bookshop example that distinguishes different editions.

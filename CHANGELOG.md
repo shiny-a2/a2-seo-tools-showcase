@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.12 preview
+
+- Keep an unsent question in the current visit so reviewers can look at a desk before finishing their request.
+- Improved room interaction during resizing. Checked the bilingual flow locally with mouse and simulated touch in both themes.
+
 ### Workspace 0.6.11 preview
 
 - Improved desk motion and checked that a tap during a view change cannot open the previous case.
