@@ -2,6 +2,10 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.9 preview
+
+Tested a private review flow on desktop and phone-sized browser windows. The office follows local time and remembers a lighter display option. Returning from a receipt keeps the report filter. In the sales exercise, a human can take over, and a revised budget stays private until the shopper shares it. All checks used synthetic data on a local test host.
+
 ### Workspace 0.6.8 preview
 
 Added a shared-contact rehearsal in Persian and English. Reviewers can see the effect of a decision before confirming it. The member can check a receipt while the purchase history and credit stay private. Tested with synthetic records in separate browser sessions.
