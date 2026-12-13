@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Reviewers can now compare two sample inventory lists and open each missing item from the manager summary. An absent item stays marked unknown. A recorded zero is shown separately. The same flow works in Persian and English, including a bookshop example that distinguishes different editions.
+
 The new preview opens a sample room for authorized reviewers. Its lighting, clock and reading lamp follow the viewer’s device time. A lighter view keeps cases and receipts available without 3D. A bilingual sales exercise also lets reviewers change a shopper’s budget and check that a second channel needs permission to see the revision. Tested locally with synthetic data. External access and a physical phone check remain pending.
 
 A bilingual exercise now covers contacts shared by several people. A reviewer can decline a proposed link or reopen the decision. Members see a receipt without exposing another person’s purchases or credit. The exercise uses synthetic records.

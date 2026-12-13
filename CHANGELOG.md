@@ -2,6 +2,10 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.10 preview
+
+Added an inventory comparison to the office. Two lists of the same size can contain different items. The report now shows exactly which items need review and keeps incomplete data from being mistaken for a stock change. Tested locally with synthetic records in light and dark themes on desktop and phone-sized browser windows.
+
 ### Workspace 0.6.9 preview
 
 Tested a private review flow on desktop and phone-sized browser windows. The office follows local time and remembers a lighter display option. Returning from a receipt keeps the report filter. In the sales exercise, a human can take over, and a revised budget stays private until the shopper shares it. All checks used synthetic data on a local test host.
