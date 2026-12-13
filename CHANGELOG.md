@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.0 preview
+
+Added a bilingual referral and follow-up walkthrough with fictional accounts. The credit view explains how a return affects an unused gift and flags previously used credit for review. A human operator can take over a draft without sending a duplicate message.
+
+Local tests covered concurrent confirmations, reconnection, consent withdrawal, mobile-sized and desktop layouts in both themes and independent account access. The call walkthrough uses a simulator. No real payment, call, message or production rollout was involved.
+
 ### Workspace 0.5.0 preview
 
 Added a sales and support trial alongside the team advisor. A shop can compare skill costs and test evidence-based answers before activating the sample channel. A quality dashboard helps reviewers spot missing information and follow a correction through testing.
