@@ -2,6 +2,14 @@
 
 ## 2026-12-13
 
+### Workspace 0.2.0 preview
+
+A writer’s notebook now opens a case that keeps its draft, editorial decision and sample cost together. The office remembers the previous view after a return. A simulated lost response stays unresolved until the destination can be checked, so a reviewer can distinguish a draft from publication.
+
+A two-office overview and practice credit review demonstrate how duplicate approvals can be handled. Tests covered repeated actions, returning after a restart, switching views while disconnected, and light and dark browser layouts with touch and keyboard input. This is a local demonstration with fictional records. No real funds, publication, customer access or measured business outcomes are involved.
+
+### Search opportunity preview
+
 Added a review preview for search opportunities in A2 Workspace. A local report groups evidence by page and search term, filters incomplete inputs and flags gaps in catalog coverage. The office uses fictional data so the team can practice revision and approval without exposing search records.
 
 Local Chrome checks covered mobile and desktop layouts in both color schemes, keyboard interaction, reduced motion and a fallback without WebGL. Separate report checks covered duplicate records, missing metrics and site boundaries. No production publishing, model usage or measured ranking or sales outcome is claimed.

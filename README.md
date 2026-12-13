@@ -1,8 +1,10 @@
 # Catalog content and metadata maintenance
 
-## A2 Workspace · offline review preview
+## A2 Workspace · local review preview
 
-A store team can now rehearse an editorial decision in a Persian-language office. A fictional search analyst hands a proposal to a manager, who can accept it, return it with a reason or escalate after two revisions. A lightweight list provides the same controls without 3D rendering.
+In the Persian office, selecting a writer's notebook opens a sample case with its search evidence, draft, manager decision and estimated cost. A reviewer can return a proposal with a reason, check a revision or ask for human review. The case retains its history after a restart. A keyboard-accessible list provides the same path without 3D rendering.
+
+The preview shows what happens when the response to a draft request goes missing. The reviewer can check the simulated destination before deciding what to do next. A separate operations view shows aggregate indicators for two fictional offices and a practice credit review. All examples use synthetic data.
 
 A separate local report pairs search terms with catalog pages and suggests up to ten checks. Each entry shows its URL, reporting period, observed metrics and a next step. Coverage notes explain which rows could not be matched. This helps a reviewer decide where to look first without treating missing data as a missed sale.
 
