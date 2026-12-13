@@ -2,6 +2,10 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.7 preview
+
+Connected the first interactive room to the local bilingual office. Reviewers can move closer to the desk, switch lighting and return from a receipt without losing their place. A pending pause stays visible even if graphics restart. The preview uses sample data and starts in the previous layout.
+
 ### Workspace 0.6.6 preview
 
 Added an optional desk view for the local Persian and English previews. Reviewers can check the hourly rate, open an authorized report, pause monitoring and read the matching receipt. Expired access clears the previous view. The switch starts off and preserves the existing layout for other visitors.

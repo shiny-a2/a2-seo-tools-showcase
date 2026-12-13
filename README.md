@@ -2,7 +2,7 @@
 
 ## A2 Workspace · local review preview
 
-An optional office view keeps the desk in sight while reviewers move from a sample hire to a report and receipt. They can pause monitoring or return to the familiar layout. The text controls also work with 3D graphics turned off.
+In the local office preview, reviewers can select a desk, inspect a sample report and open its receipt. Returning restores the previous report filter. The desk offers daylight and dusk lighting, and the same actions are available with 3D graphics turned off. Reviewers can pause monitoring while a report loads.
 
 In the Persian year-end exercise, reviewers can follow a pending reservation through midnight and see which gift credit expires. The sample cash and refund balances and the member’s tier stay visible for comparison.
 
