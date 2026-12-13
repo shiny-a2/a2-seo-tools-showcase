@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+The store preview lets a team choose a site support specialist, add optional skills and see the combined hourly estimate before accepting a sample agreement. Two fictional accounts use the same flow with independent budgets and report access. A read-only view lets a reviewer trace a reported change back to its evidence and see which measurements are missing.
+
 In the Persian office, selecting a writer's notebook opens a sample case with its search evidence, draft, manager decision and estimated cost. A reviewer can return a proposal with a reason, check a revision or ask for human review. The case retains its history after a restart. A keyboard-accessible list provides the same path without 3D rendering.
 
 The preview shows what happens when the response to a draft request goes missing. The reviewer can check the simulated destination before deciding what to do next. A separate operations view shows aggregate indicators for two fictional offices and a practice credit review. All examples use synthetic data.

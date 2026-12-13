@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.3.0 preview
+
+A support specialist can now be configured with price monitoring, stock monitoring and a manager summary. The preview shows the rate change, terms and estimated shift cost together. The resulting desk opens a read-only history so a reviewer can investigate an earlier change without repeating the original action.
+
+The team tested two distinct demo accounts, repeated checkout, changes from different tabs, expired access and incomplete reports. Browser checks included keyboard and touch interactions in both color schemes. The notice flow is simulated. The preview makes no real charge or outbound delivery.
+
 ### Workspace 0.2.0 preview
 
 A writer’s notebook now opens a case that keeps its draft, editorial decision and sample cost together. The office remembers the previous view after a return. A simulated lost response stays unresolved until the destination can be checked, so a reviewer can distinguish a draft from publication.
