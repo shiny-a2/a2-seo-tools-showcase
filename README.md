@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+In the Persian year-end exercise, reviewers can follow a pending reservation through midnight and see which gift credit expires. The sample cash and refund balances and the member’s tier stay visible for comparison.
+
 A bilingual review panel lets a team rehearse a credit transfer with sample data. Reviewers can see how a small discrepancy stops the transfer and confirm that the original gift balance and reservation stay intact.
 
 The local Club preview shows how a branch receipt and an online order can describe one purchase. Reviewers can load them in either order, see when evidence is missing and trace the single reward after both records match.

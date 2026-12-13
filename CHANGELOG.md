@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.5 preview
+
+Added a bilingual exercise for gift expiry at the Persian year boundary. A reserved amount returns to its original balance before the eligible remainder expires. Reviewers can repeat the check and compare the receipt.
+
+Checked partial use, interruptions, repeated requests, isolation and both themes at mobile and desktop widths. The sample runs locally with synthetic balances. No real funds changed hands.
+
 ### Workspace 0.6.4 preview
 
 The local Club preview now compares a temporary balance with the original and shows the result after rollback. A fictional example introduces a one-rial difference to demonstrate when a transfer should stop.
