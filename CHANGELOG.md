@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.1 preview
+
+Made referral promises and follow-up assignments easier to verify. Two competing invitations and a subsequent change of terms now have repeatable fictional examples. The trial also shows how repeated lead receipts and overlapping requests from a person and an assistant resolve to one task.
+
+Local checks covered concurrent actions, permissions, desktop and mobile layouts in both themes. A separate routing exercise distributed 40 synthetic leads evenly between two eligible operators. Live customer routing remains outside this preview.
+
 ### Workspace 0.6.0 preview
 
 Added a bilingual referral and follow-up walkthrough with fictional accounts. The credit view explains how a return affects an unused gift and flags previously used credit for review. A human operator can take over a draft without sending a duplicate message.

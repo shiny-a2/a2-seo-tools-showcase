@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+The local trial preserves the first valid invitation when two people refer the same friend. A reviewer can compare the rate originally promised with the rate offered to future members. In the follow-up desk, the original recipient stays visible after work returns to the manager.
+
 The bilingual trial now follows an invitation through eligibility, credit, usage and a return. A reviewer can trace an amount to its original entry, see when a case needs review and hand a proposed follow-up to a person. A separate practice activity offers an optional device voice for short English exercises.
 
 A second sales experience is now available in the local trial. A shop can select sales, support or both, preview answers from a limited catalog and review one combined rate. A separate activation step lets a reviewer test replies and human handoffs. A quality view highlights missing evidence and distinguishes a proposed fix from a verified outcome.
