@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+A Persian or English request can start with the problem the customer wants solved. The local advisor asks about scope and permission, checks whether the existing desk can do the work, and shows the cost of a skill change across a full shift. A bookstore example keeps different editions separate. A reviewer can inspect a proposed assignment before opening any records.
+
 The store preview lets a team choose a site support specialist, add optional skills and see the combined hourly estimate before accepting a sample agreement. Two fictional accounts use the same flow with independent budgets and report access. A read-only view lets a reviewer trace a reported change back to its evidence and see which measurements are missing.
 
 In the Persian office, selecting a writer's notebook opens a sample case with its search evidence, draft, manager decision and estimated cost. A reviewer can return a proposal with a reason, check a revision or ask for human review. The case retains its history after a restart. A keyboard-accessible list provides the same path without 3D rendering.

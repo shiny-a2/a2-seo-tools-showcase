@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.4.0 preview
+
+Guided intake can now reuse an existing desk, suggest a skill upgrade or explain a gap. The Persian and English trials show a shift estimate and an optional spending limit before a sample order. Short-lived quotes, separate installation and read decisions, and a manager plan make the first task easier to review.
+
+Checks covered duplicate actions, expiry, a changed source, credit limits and distinct book editions. Browser tests exercised both color schemes, mobile-sized views and a text path without 3D rendering. The advisor uses rules in this local release. Live accounts, paid services and commercial availability remain outside the preview.
+
 ### Workspace 0.3.0 preview
 
 A support specialist can now be configured with price monitoring, stock monitoring and a manager summary. The preview shows the rate change, terms and estimated shift cost together. The resulting desk opens a read-only history so a reviewer can investigate an earlier change without repeating the original action.
