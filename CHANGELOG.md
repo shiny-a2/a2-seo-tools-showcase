@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.6 preview
+
+Added an optional desk view for the local Persian and English previews. Reviewers can check the hourly rate, open an authorized report, pause monitoring and read the matching receipt. Expired access clears the previous view. The switch starts off and preserves the existing layout for other visitors.
+
+The local membership exercise now covers shared or reassigned contact numbers. Reviewers can see the review status and withdraw permissions while earlier purchase details stay hidden.
+
 ### Workspace 0.6.5 preview
 
 Added a bilingual exercise for gift expiry at the Persian year boundary. A reserved amount returns to its original balance before the eligible remainder expires. Reviewers can repeat the check and compare the receipt.

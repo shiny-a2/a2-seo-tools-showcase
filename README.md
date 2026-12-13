@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+An optional office view keeps the desk in sight while reviewers move from a sample hire to a report and receipt. They can pause monitoring or return to the familiar layout. The text controls also work with 3D graphics turned off.
+
 In the Persian year-end exercise, reviewers can follow a pending reservation through midnight and see which gift credit expires. The sample cash and refund balances and the member’s tier stay visible for comparison.
 
 A bilingual review panel lets a team rehearse a credit transfer with sample data. Reviewers can see how a small discrepancy stops the transfer and confirm that the original gift balance and reservation stay intact.
