@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+The local Club preview shows how a branch receipt and an online order can describe one purchase. Reviewers can load them in either order, see when evidence is missing and trace the single reward after both records match.
+
 A local CRM exercise now shows who owns each follow-up and when responsibility changes. Repeating the same sample lead keeps one task. A manager can assign an open draft to a new operator while preserving the original record.
 
 The local trial preserves the first valid invitation when two people refer the same friend. A reviewer can compare the rate originally promised with the rate offered to future members. In the follow-up desk, the original recipient stays visible after work returns to the manager.

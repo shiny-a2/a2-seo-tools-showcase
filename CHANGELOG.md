@@ -2,6 +2,12 @@
 
 ## 2026-12-13
 
+### Workspace 0.6.3 preview
+
+A bilingual exercise follows one fictional purchase across a branch and a web shop. Repeated receipts keep a single reward. A separate example shows how an amount discrepancy puts the case on hold for review.
+
+Checked simultaneous and repeated submissions, interrupted writes, recovery and a return. Desktop and mobile layouts were exercised in light and dark themes in Chrome. The examples use synthetic data only.
+
 ### Workspace 0.6.2 preview
 
 Linked a sample lead to its follow-up in two independent trial offices. Each office keeps its own evidence even when the incoming number matches. An open draft stays with the manager until an explicit handover.
