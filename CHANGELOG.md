@@ -1,3 +1,7 @@
+## 2026-12-14 · Trial skill selection
+
+Added the first public office-to-catalogue skill selection route, with versioned trial quotes from the existing private service and explicit confirmation. Added visual quality choices and a scripted guide. Two isolated backend-grant UI flows and eight live interface contexts passed. Frame rate remained near the observed 30 Hz browser clock; 60 FPS is unconfirmed. Natural standing animation and additional department routes remain open.
+
 ## 2026-12-14 · Reversible 3D entrance
 
 Published the reviewed five-stage Workspace entrance with sliding doors, a lobby, Raha and the first specialist. Retained the existing private office and role catalogue. Checked Persian and English, mobile and desktop layouts, reduced motion and fallback. Eight live browser contexts passed. The prior static release was restored and re-promoted during rollback verification. Backend and customer access were not redeployed. Phone tests used emulation.
