@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.27 preview
+
+- Keep a shopper's previous limit while they clarify a short amount. A correction in one tab takes precedence over a delayed answer from another.
+- Recheck the same sample item after the shopper changes a strap preference. If the strap does not match, the practice shop explains why it cannot suggest that item.
+- The bilingual exercise uses fictional data. It places no orders.
+
 ### Workspace 0.6.26 preview
 
 - Ask for one-time permission before checking a fictional purchase. Offer a product code field when the shopper wants to skip this step.
