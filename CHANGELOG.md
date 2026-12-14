@@ -1,3 +1,7 @@
+## 2026-12-14 · Office navigation and connection readiness
+
+Added collapsible shortcuts from the existing 3D entrance to authenticated office panels. Added a bilingual configuration-proposal form with zero default budgets, explicit blocked prerequisites and a read-only check of the current source classification. The form does not apply settings or enable a provider. Twenty-nine focused checks and four protected UI contexts passed; existing trial hiring, reports and pause remain available. No new graphics delivery, live customer connector, model spending or background work is claimed.
+
 ## 2026-12-14 · Manual trial inspection
 
 Exposed the existing authenticated historical inspection, case proof and pause controls in the owner preview. Two isolated backend UI flows and 26 existing shop tests passed. Real-customer connectors and live model activation remain blocked. No external messages or new background work were enabled.
