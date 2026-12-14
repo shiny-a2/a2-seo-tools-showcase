@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.36 preview
+
+- Compare up to two different gifts with shipping included. Each item has its own total.
+- Review a specific option in Persian or English and keep the original budget unit.
+- Unknown shipping leaves prices provisional and selection unavailable. This local exercise creates no order.
+
 ### Workspace 0.6.35 preview
 
 - Try shipping estimates in the local Persian and English gift exercises without entering an address.

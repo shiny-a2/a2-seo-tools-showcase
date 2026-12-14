@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Try comparing two gifts in a fictional shop. See how the shipping method changes the choices that fit your budget. Review the second option to check the exact item. When delivery costs are missing, you can still see how much of the budget remains.
+
 Will a gift fit the budget after shipping? In two fictional shops, choose a sample zone and service to see the item price, fee and total. A separate shipping limit helps explain why an otherwise affordable choice may cost too much. An unknown fee stays visible as unknown.
 
 Can two discounts be combined? The practice shop now explains the rule for the selected gift. Guests can read it without sharing a purchase history. The bookshop example shows how someone can allow one check and return to the original price. All examples use fictional data.
