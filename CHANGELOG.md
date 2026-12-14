@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.32 preview
+
+- Ask how much two sample gifts differ in price. Check their weights and see the evidence for each item in Persian or English.
+- Select either price for review or exclude an item. Refreshing returns to the current comparison while it is active.
+- This local preview uses fictional products. The exercise creates no order and takes no payment.
+
 ### Workspace 0.6.31 preview
 
 - Compare the price, weight and strap or binding of two fictional gifts in Persian and English.

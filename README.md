@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+How much more does the lighter book cost? The practice shop shows the price difference before you decide. Try selecting a book, excluding it and changing the budget. The comparison keeps your exclusion when you return and leaves the next choice to you.
+
 One watch weighs 42 grams less and costs 30,000 toman more. Is the difference worth it to you? The practice shop shows the measurements, prices and strap materials side by side. Switch between weight and price, or require a particular strap. Try the same comparison with two book bindings.
 
 What happens if the watch you picked sells out? Try the stock change exercise. The practice shop asks before checking the other item and shows whether its current sample price fits your budget. You can also decline and end the search.
