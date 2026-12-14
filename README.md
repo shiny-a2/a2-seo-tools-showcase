@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Try a sample budget in Persian or English. If the currency is missing, the practice desk asks which one to use. If a partial product code fits two options, shoppers can see both complete codes and confirm their choice. The previous recommendation stays in place while they decide. This local exercise uses sample products.
+
 In the bilingual practice office, shoppers can report a payment or ask for help in the chat. The desk shows what is still unconfirmed. Reviewers can match a sample request, withdraw it and see automated replies stay paused until an explicit return. The exercise uses synthetic data and sends no messages.
 
 Shoppers can check another item's price and still return to the original recommendation. The practice desk reads the latest price and stock before offering a simulated staff review. The bilingual flow lets reviewers see how a changed quote or a pause in another tab affects the decision. It does not place orders or collect payment.

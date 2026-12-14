@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.19 preview
+
+- Ask for the missing currency or full model code before updating a practice comparison. Shoppers can check the amount and revise their choice.
+- Keep the previous result when a draft is cancelled or another tab pauses the conversation. These examples use synthetic data.
+
 ### Workspace 0.6.18 preview
 
 - Separate a payment report from confirmation so a shopper can ask a follow-up without repeating a payment.
