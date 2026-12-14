@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Follow an advisor to the store specialist and turn the catalogue page. A fictional example shows why missing entries need a review before anyone changes stock. The bilingual local preview also includes a text report.
+
 Try comparing two gifts in a fictional shop. See how the shipping method changes the choices that fit your budget. Review the second option to check the exact item. When delivery costs are missing, you can still see how much of the budget remains.
 
 Will a gift fit the budget after shipping? In two fictional shops, choose a sample zone and service to see the item price, fee and total. A separate shipping limit helps explain why an otherwise affordable choice may cost too much. An unknown fee stays visible as unknown.

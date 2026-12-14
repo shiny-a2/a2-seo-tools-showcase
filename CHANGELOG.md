@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.37 preview
+
+- Walk through a fictional store review in English or Persian. Return to the same advisor with an editable note or decline.
+- Keep the report readable when 3D graphics are unavailable. Checked locally on desktop and in mobile emulation.
+
 ### Workspace 0.6.36 preview
 
 - Compare up to two different gifts with shipping included. Each item has its own total.
