@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.17 preview
+
+- Keep a suggested item distinct from the last price viewed. Show the code, rechecked price and time limit so shoppers know what they are reviewing.
+- In the local practice office, a late confirmation prompts a fresh check. Tested Persian and English layouts with simulated products, touch and desktop input, including a pause from a second tab.
+
 ### Workspace 0.6.16 preview
 
 - Keep the order of two sample models while comparing prices. A shopper can correct a code without losing the distinction between similar variants.

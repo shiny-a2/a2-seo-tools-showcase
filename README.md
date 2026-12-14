@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Shoppers can check another item's price and still return to the original recommendation. The practice desk reads the latest price and stock before offering a simulated staff review. The bilingual flow lets reviewers see how a changed quote or a pause in another tab affects the decision. It does not place orders or collect payment.
+
 In the practice office, shoppers can correct a model code, compare two products in their preferred order and ask for just the price. A budget preview shows the equivalent in rial or toman and makes it clear whether the limit itself is included.
 
 Reviewers can now hand a sample conversation to a person while a result is pending. The sales desk shows which earlier receipt can be checked and which late result was withheld. The exercise works in English and Persian using sample data.
