@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.34 preview
+
+- Check whether a first-purchase benefit can be combined with a published discount on the selected item.
+- Try the guest and sample account paths. An individual check needs separate permission. Refreshing hides the answer.
+- The Persian and English exercises preserve the price and spending limit. No coupon or order is created.
+
 ### Workspace 0.6.33 preview
 
 - Verify the current price and published discount for one selected gift. The practice shop hides expired discount evidence on refresh.
