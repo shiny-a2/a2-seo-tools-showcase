@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Will a gift fit the budget after shipping? In two fictional shops, choose a sample zone and service to see the item price, fee and total. A separate shipping limit helps explain why an otherwise affordable choice may cost too much. An unknown fee stays visible as unknown.
+
 Can two discounts be combined? The practice shop now explains the rule for the selected gift. Guests can read it without sharing a purchase history. The bookshop example shows how someone can allow one check and return to the original price. All examples use fictional data.
 
 How much would you pay for the book? Check the published discount, propose a total or ask for a reduction. The Persian and English examples show the resulting figure before asking for permission to discuss it. The exercise works locally with fictional products and sends no messages.

@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.35 preview
+
+- Try shipping estimates in the local Persian and English gift exercises without entering an address.
+- See whether both the fee and total fit the chosen limits. Missing rates remain unresolved.
+- A changed estimate requires a fresh decision. The exercise does not send requests or place orders.
+
 ### Workspace 0.6.34 preview
 
 - Check whether a first-purchase benefit can be combined with a published discount on the selected item.
