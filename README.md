@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+In the local gift exercise, select an item and a deadline. See when the shop could prepare it, whether a delivery estimate is available and how a cheaper option compares with your budget. The Persian and English examples use fictional products and calendars. Your original choice stays in place.
+
 In the Persian and English practice shops, try switching between brief replies and replies with stock counts and sample references. You can see when a saved choice expires or forget it immediately. Changing how much you see leaves the price and recommendation intact.
 
 In the sample shop, ask which product you viewed. You can authorize a short-lived sample visit, check the current price and stock, then revoke access. If the visit is uncertain, the advisor asks for a full model code. A separate gift search keeps the recipient’s choices out of personal preferences. The exercise works with synthetic watches and books.

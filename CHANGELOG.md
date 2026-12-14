@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.22 preview
+
+- Compare a gift with a lower-priced option while keeping the original selection. Shoppers can see the first price, refreshed price and deadline together.
+- Show when an item could be ready and flag missing or late delivery estimates. The local sample uses fictional shops and places no orders.
+
 ### Workspace 0.6.21 preview
 
 - Let shoppers save their preferred level of detail for up to ten minutes, change it or forget it. The choice stays separate from a gift search.
