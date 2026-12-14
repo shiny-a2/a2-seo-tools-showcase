@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.33 preview
+
+- Verify the current price and published discount for one selected gift. The practice shop hides expired discount evidence on refresh.
+- Preview a proposed total or requested reduction and clarify the currency unit without changing the original budget.
+- Allow a single review in the same practice conversation or decline. A change to the quote requires a fresh decision. No messages, orders or payments are created.
+
 ### Workspace 0.6.32 preview
 
 - Ask how much two sample gifts differ in price. Check their weights and see the evidence for each item in Persian or English.
