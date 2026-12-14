@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+In the Persian and English practice shops, try switching between brief replies and replies with stock counts and sample references. You can see when a saved choice expires or forget it immediately. Changing how much you see leaves the price and recommendation intact.
+
 In the sample shop, ask which product you viewed. You can authorize a short-lived sample visit, check the current price and stock, then revoke access. If the visit is uncertain, the advisor asks for a full model code. A separate gift search keeps the recipient’s choices out of personal preferences. The exercise works with synthetic watches and books.
 
 Try a sample budget in Persian or English. If the currency is missing, the practice desk asks which one to use. If a partial product code fits two options, shoppers can see both complete codes and confirm their choice. The previous recommendation stays in place while they decide. This local exercise uses sample products.

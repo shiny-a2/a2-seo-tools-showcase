@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.21 preview
+
+- Let shoppers save their preferred level of detail for up to ten minutes, change it or forget it. The choice stays separate from a gift search.
+- Keep price-only answers short and make the controls usable with a keyboard or touch. The local exercise uses synthetic products.
+
 ### Workspace 0.6.20 preview
 
 - Separate a viewed item from an earlier recommendation. Shoppers can see the time of a sample visit and when its price was checked.
