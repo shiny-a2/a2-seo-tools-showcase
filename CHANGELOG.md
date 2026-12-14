@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.16 preview
+
+- Keep the order of two sample models while comparing prices. A shopper can correct a code without losing the distinction between similar variants.
+- Show both budget units and offer a price-only response. Tested with simulated watch and book catalogues in English and Persian across light and dark desktop and mobile layouts.
+
 ### Workspace 0.6.15 preview
 
 - The practice desk now distinguishes a missing receipt from a late answer that no longer has permission. This helps reviewers check a handoff without repeating a request.
