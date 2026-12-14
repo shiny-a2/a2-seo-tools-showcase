@@ -1,3 +1,7 @@
+## 2026-12-14 · Owner preview
+
+Published a bilingual owner preview with the existing animated room and a role catalogue. The public introduction and private office have separate access checks. Synthetic office data and reports now survive a service restart. Target-host backup and restore checks and eight browser contexts passed. Physical-phone acceptance and commercial activation remain open. No real customer messages or financial actions are enabled.
+
 # Changes
 
 ## 2026-12-14
