@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.29 preview
+
+- Compare two sample gifts by weight and size in Persian and English. See the measurements first and decide which matters more.
+- Keep the order of the pair and remember an excluded item when the budget changes. An uncertain measurement leaves that choice open.
+- Explore the local exercise with fictional watches or books. No purchase or message is sent.
+
 ### Workspace 0.6.28 preview
 
 - Separate gift requirements from earlier personal preferences. The practice shop keeps the new budget when the shopper returns.

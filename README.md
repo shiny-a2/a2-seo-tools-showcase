@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+The lighter watch has a larger case. Which would you choose? Compare the measurements in the bilingual practice shop, choose a priority and try excluding an item. The desk explains when nothing fits. You can try the same exercise with two fictional books.
+
 Choosing a gift? Start with a new budget, select a watch style or a book size, and come back to just the next question. The practice shop checks the available items and shows the price and evidence for a match. Try it in Persian or English with fictional products.
 
 Unsure what a short budget figure means? In the Persian and English practice shops, the assistant asks for the unit. You can reopen the question, fix a typo and check the same model again. The original comparison stays on screen.
