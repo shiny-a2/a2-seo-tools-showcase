@@ -4,6 +4,8 @@
 
 ### Workspace 0.6.37 preview
 
+- Keep your place in the offline catalogue when turning a phone or resizing the window. Verified in desktop Chrome and mobile emulation.
+
 - Walk through a fictional store review in English or Persian. Return to the same advisor with an editable note or decline.
 - Keep the report readable when 3D graphics are unavailable. Checked locally on desktop and in mobile emulation.
 
