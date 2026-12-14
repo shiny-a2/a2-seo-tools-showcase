@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.31 preview
+
+- Compare the price, weight and strap or binding of two fictional gifts in Persian and English.
+- Rule out a particular item or a material. The desk remembers your choice while you clarify a budget and explains when neither item fits.
+- Try both priorities and review the sample evidence. The local exercise creates no order or charge.
+
 ### Workspace 0.6.30 preview
 
 - Choose a watch or book in a bilingual practice shop and see how a stock change affects that exact item.

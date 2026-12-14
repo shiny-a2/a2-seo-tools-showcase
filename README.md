@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+One watch weighs 42 grams less and costs 30,000 toman more. Is the difference worth it to you? The practice shop shows the measurements, prices and strap materials side by side. Switch between weight and price, or require a particular strap. Try the same comparison with two book bindings.
+
 What happens if the watch you picked sells out? Try the stock change exercise. The practice shop asks before checking the other item and shows whether its current sample price fits your budget. You can also decline and end the search.
 
 The lighter watch has a larger case. Which would you choose? Compare the measurements in the bilingual practice shop, choose a priority and try excluding an item. The desk explains when nothing fits. You can try the same exercise with two fictional books.
