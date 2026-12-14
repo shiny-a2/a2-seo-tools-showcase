@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.28 preview
+
+- Separate gift requirements from earlier personal preferences. The practice shop keeps the new budget when the shopper returns.
+- Show why a particular item qualifies. An unclear amount pauses the suggestion until the shopper selects a unit.
+- Closing the selection also clears the result in a second tab. The exercise uses sample watches and books and creates no purchase.
+
 ### Workspace 0.6.27 preview
 
 - Keep a shopper's previous limit while they clarify a short amount. A correction in one tab takes precedence over a delayed answer from another.

@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Choosing a gift? Start with a new budget, select a watch style or a book size, and come back to just the next question. The practice shop checks the available items and shows the price and evidence for a match. Try it in Persian or English with fictional products.
+
 Unsure what a short budget figure means? In the Persian and English practice shops, the assistant asks for the unit. You can reopen the question, fix a typo and check the same model again. The original comparison stays on screen.
 
 In the bilingual practice shop, ask for a different item based on one fictional purchase. You decide whether to allow the check or enter a product code instead. Try changing the budget and see the same suggestion checked against the new limit. You can close it early and keep the original comparison.
