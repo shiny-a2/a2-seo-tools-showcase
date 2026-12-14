@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.18 preview
+
+- Separate a payment report from confirmation so a shopper can ask a follow-up without repeating a payment.
+- Let reviewers practise asking for chat support, withdrawing a request and returning control to the assistant. The local walkthrough covers both languages on narrow and wide layouts. No real payment or staff conversation takes place.
+
 ### Workspace 0.6.17 preview
 
 - Keep a suggested item distinct from the last price viewed. Show the code, rechecked price and time limit so shoppers know what they are reviewing.
