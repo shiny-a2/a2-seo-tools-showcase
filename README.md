@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+How much larger is this watch case? How much taller is that book? Compare fictional items in Persian or English and see why a missing unit can prevent a reliable answer. The desk also shows which sample terms have evidence and which still need a shop's confirmation.
+
 In the local gift exercise, select an item and a deadline. See when the shop could prepare it, whether a delivery estimate is available and how a cheaper option compares with your budget. The Persian and English examples use fictional products and calendars. Your original choice stays in place.
 
 In the Persian and English practice shops, try switching between brief replies and replies with stock counts and sample references. You can see when a saved choice expires or forget it immediately. Changing how much you see leaves the price and recommendation intact.

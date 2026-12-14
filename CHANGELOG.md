@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.23 preview
+
+- Compare two watch case diameters or two book heights in a common unit. Explain why a wrist measurement cannot answer a question about case size.
+- Keep the shop's sample evidence beside each confirmed detail. Leave a missing or disputed term open for clarification.
+- Preserve the original selection when checking a different example. Both practice shops use fictional data.
+
 ### Workspace 0.6.22 preview
 
 - Compare a gift with a lower-priced option while keeping the original selection. Shoppers can see the first price, refreshed price and deadline together.
