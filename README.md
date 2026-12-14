@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Reviewers can now hand a sample conversation to a person while a result is pending. The sales desk shows which earlier receipt can be checked and which late result was withheld. The exercise works in English and Persian using sample data.
+
 The practice office now reduces visual detail in stages on a busy device. If it switches to text controls, you can reopen the room at the same angle without repeating a request. A quick pause confirmation keeps the return to the desk in motion. The latest review used sample data on a Mac with a desktop browser and simulated phone input.
 
 Reviewers can choose whether to request a follow-up. If the simulated response goes missing, they can check the original receipt without submitting twice. The bilingual exercise uses sample identities and sends no messages.

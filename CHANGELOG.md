@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.15 preview
+
+- The practice desk now distinguishes a missing receipt from a late answer that no longer has permission. This helps reviewers check a handoff without repeating a request.
+- Exercised the flow in Persian and English in light and dark desktop and mobile layouts. Checks used simulated conversations and a local preview.
+
 ### Workspace 0.6.14 preview
 
 - Made the room easier to use when drawing slows down. Visual effects scale back in stages, and text controls stay available.
