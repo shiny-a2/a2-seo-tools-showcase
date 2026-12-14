@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.30 preview
+
+- Choose a watch or book in a bilingual practice shop and see how a stock change affects that exact item.
+- Allow one check of the remaining option, set a strict price limit or decline. Reloading preserves the pending question without extending its deadline.
+- The exercise uses fictional items and leaves stock unchanged. It never places an order or sends a reminder.
+
 ### Workspace 0.6.29 preview
 
 - Compare two sample gifts by weight and size in Persian and English. See the measurements first and decide which matters more.
