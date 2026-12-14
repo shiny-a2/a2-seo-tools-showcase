@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.24 preview
+
+- Recheck the selected item after a pause. An unavailable price stays unknown.
+- Try a simulated price drop in Persian or English with a separate, revocable choice. The example sends no messages and leaves the shop unchanged.
+- Test delayed actions across two tabs so an old result no longer obscures a withdrawal or return.
+
 ### Workspace 0.6.23 preview
 
 - Compare two watch case diameters or two book heights in a common unit. Explain why a wrist measurement cannot answer a question about case size.

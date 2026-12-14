@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Pause a comparison and come back to the same model. In the practice shop, you can recheck the price without signing up for a reminder. You can also try a one-time preview of a simulated price drop and withdraw permission from a second tab. The exercise uses fictional items and sends no messages.
+
 How much larger is this watch case? How much taller is that book? Compare fictional items in Persian or English and see why a missing unit can prevent a reliable answer. The desk also shows which sample terms have evidence and which still need a shop's confirmation.
 
 In the local gift exercise, select an item and a deadline. See when the shop could prepare it, whether a delivery estimate is available and how a cheaper option compares with your budget. The Persian and English examples use fictional products and calendars. Your original choice stays in place.
