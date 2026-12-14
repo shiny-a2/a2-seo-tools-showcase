@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.26 preview
+
+- Ask for one-time permission before checking a fictional purchase. Offer a product code field when the shopper wants to skip this step.
+- Let the shopper revise the budget for an alternative without losing the original comparison.
+- Clear the suggestion across two browser tabs when the shopper revokes access. This local exercise uses fictional data and places no orders.
+
 ### Workspace 0.6.25 preview
 
 - Keep a shopper's picture order across a reload and show the model code beside each local illustration.
