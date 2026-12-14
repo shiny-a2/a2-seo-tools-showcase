@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.14 preview
+
+- Made the room easier to use when drawing slows down. Visual effects scale back in stages, and text controls stay available.
+- Checked the local preview in Persian and English, in light and dark themes. Verified that returning to the room preserves the viewing angle during the same visit and does not send another request.
+
 ### Workspace 0.6.13 preview
 
 - Added a practice follow-up with explicit permission, editing and withdrawal. A receipt check lets the reviewer resolve a missing reply without repeating the request.
