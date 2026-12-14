@@ -1,3 +1,9 @@
+## 2026-12-15 · Integrated graphics and protected office preview
+
+Integrated the reviewed interactive entrance, standing characters, department selection, continuous camera movement, 3D catalogue and local-time lighting into the existing preview. Persian public and private surfaces use the supplied IRANYekan font; English retains a Latin fallback. The existing budget controls, durable trial data and restricted office remain intact. The catalogue still distinguishes the one available trial route from future departments.
+
+Fifty-five focused checks, four protected interface contexts and two isolated catalogue-to-backend journeys passed. A sequential M1/Chrome measurement remained near 60 rendered frames per second; p95 frame time changed from 16.7 to 16.8 ms, so no performance improvement is claimed. Mobile evidence uses browser emulation. Central identity has a tested, fail-closed client adapter but still lacks an operational issuer and independent model-gateway registration. No real identity verification or paid AI response is claimed. Publication retains the previous releases and a target-host database backup. No background development was enabled.
+
 ## 2026-12-14 · Durable scoped USD controls
 
 Added persistent, versioned USD test settings to the existing protected office. Reused the provider reservation and audit ledger, with exact micro-dollar accounting, shared task/day/month ceilings, unknown-result holds and explicit pause. A concurrent two-request test admitted only one 7-cent reserve against 10 cents available. Forty focused checks and four protected layouts passed, including service restart and fresh-session recovery. Real identity and an independently scoped model gateway remain blocked; the visible reply and usage are explicitly synthetic. Existing graphics and commercial services are unchanged. No paid model calls or background development were enabled.
