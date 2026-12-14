@@ -1,3 +1,7 @@
+## 2026-12-14 · Durable scoped USD controls
+
+Added persistent, versioned USD test settings to the existing protected office. Reused the provider reservation and audit ledger, with exact micro-dollar accounting, shared task/day/month ceilings, unknown-result holds and explicit pause. A concurrent two-request test admitted only one 7-cent reserve against 10 cents available. Forty focused checks and four protected layouts passed, including service restart and fresh-session recovery. Real identity and an independently scoped model gateway remain blocked; the visible reply and usage are explicitly synthetic. Existing graphics and commercial services are unchanged. No paid model calls or background development were enabled.
+
 ## 2026-12-14 · Office navigation and connection readiness
 
 Added collapsible shortcuts from the existing 3D entrance to authenticated office panels. Added a bilingual configuration-proposal form with zero default budgets, explicit blocked prerequisites and a read-only check of the current source classification. The form does not apply settings or enable a provider. Twenty-nine focused checks and four protected UI contexts passed; existing trial hiring, reports and pause remain available. No new graphics delivery, live customer connector, model spending or background work is claimed.
