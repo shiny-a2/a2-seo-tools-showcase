@@ -1,3 +1,7 @@
+## 2026-12-14 · Manual trial inspection
+
+Exposed the existing authenticated historical inspection, case proof and pause controls in the owner preview. Two isolated backend UI flows and 26 existing shop tests passed. Real-customer connectors and live model activation remain blocked. No external messages or new background work were enabled.
+
 ## 2026-12-14 · Trial skill selection
 
 Added the first public office-to-catalogue skill selection route, with versioned trial quotes from the existing private service and explicit confirmation. Added visual quality choices and a scripted guide. Two isolated backend-grant UI flows and eight live interface contexts passed. Frame rate remained near the observed 30 Hz browser clock; 60 FPS is unconfirmed. Natural standing animation and additional department routes remain open.
