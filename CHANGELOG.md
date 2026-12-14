@@ -2,6 +2,11 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.20 preview
+
+- Separate a viewed item from an earlier recommendation. Shoppers can see the time of a sample visit and when its price was checked.
+- Let shoppers revoke access and start a fresh gift search. The bilingual local exercise covers narrow and desktop screens using sample data.
+
 ### Workspace 0.6.19 preview
 
 - Ask for the missing currency or full model code before updating a practice comparison. Shoppers can check the amount and revise their choice.

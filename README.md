@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+In the sample shop, ask which product you viewed. You can authorize a short-lived sample visit, check the current price and stock, then revoke access. If the visit is uncertain, the advisor asks for a full model code. A separate gift search keeps the recipient’s choices out of personal preferences. The exercise works with synthetic watches and books.
+
 Try a sample budget in Persian or English. If the currency is missing, the practice desk asks which one to use. If a partial product code fits two options, shoppers can see both complete codes and confirm their choice. The previous recommendation stays in place while they decide. This local exercise uses sample products.
 
 In the bilingual practice office, shoppers can report a payment or ask for help in the chat. The desk shows what is still unconfirmed. Reviewers can match a sample request, withdraw it and see automated replies stay paused until an explicit return. The exercise uses synthetic data and sends no messages.
