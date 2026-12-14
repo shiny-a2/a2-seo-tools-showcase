@@ -2,6 +2,12 @@
 
 ## 2026-12-14
 
+### Workspace 0.6.25 preview
+
+- Keep a shopper's picture order across a reload and show the model code beside each local illustration.
+- Ask which item the shopper means when the name matches two variants. Keep the original suggestion unchanged.
+- Check time limits and delayed selections in two tabs using sample data.
+
 ### Workspace 0.6.24 preview
 
 - Recheck the selected item after a pause. An unavailable price stays unknown.

@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Try comparing two sample illustrations in reverse order. Reload the page and pick the second one. The desk follows the order you see and lets you correct the choice by name. When two items share a maker, it asks which model you meant. This exercise runs in Persian and English with fictional watch and book catalogues.
+
 Pause a comparison and come back to the same model. In the practice shop, you can recheck the price without signing up for a reminder. You can also try a one-time preview of a simulated price drop and withdraw permission from a second tab. The exercise uses fictional items and sends no messages.
 
 How much larger is this watch case? How much taller is that book? Compare fictional items in Persian or English and see why a missing unit can prevent a reliable answer. The desk also shows which sample terms have evidence and which still need a shop's confirmation.
