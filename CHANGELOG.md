@@ -1,3 +1,7 @@
+## 2026-12-16 · Trial quote and consent checks in two browser engines
+
+Verified the Workspace catalogue’s itemized trial estimate and explicit consent flow in Chrome and Playwright WebKit. Each local run displayed the fixture-backed hourly rate and estimate, then created one trial grant after confirmation. The rehearsal used a disposable backend and local HTTPS; it activated no live charge or customer account.
+
 ## 2026-12-16 · WebKit checks for the Workspace preview
 
 Ran the bilingual Workspace tour, sample report and return to reception in Chrome and Playwright WebKit on desktop and mobile-sized viewports. The checks preserved the chosen department and skills, confirmed unavailable roles stayed disabled, and blocked requests outside the local fixture. Safari on a physical device remains unverified.
