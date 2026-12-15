@@ -1,3 +1,7 @@
+## 2026-12-16 · WebKit checks for the Workspace preview
+
+Ran the bilingual Workspace tour, sample report and return to reception in Chrome and Playwright WebKit on desktop and mobile-sized viewports. The checks preserved the chosen department and skills, confirmed unavailable roles stayed disabled, and blocked requests outside the local fixture. Safari on a physical device remains unverified.
+
 ## 2026-12-16 · Workspace tour resumes after a resize
 
 Changing the viewport height or rotating an emulated phone preserves the tour’s current position and destination, including while paused. The visitor can resume to the intended stop, and direct navigation remains available. Verified in the Persian and English Chrome preview on desktop and emulated mobile.
