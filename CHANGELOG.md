@@ -1,3 +1,7 @@
+## 2026-12-16 · Reconciled Workspace review candidate
+
+Verified the bilingual 3D report journey alongside the existing trial quote breakdown on the role pages in one pinned review candidate. The quote examples use the shared trial rules, and unavailable roles retain disabled hiring controls. Public tour validation ran locally in Chrome desktop and mobile emulation.
+
 ## 2026-12-16 · Workspace tour and profile compatibility
 
 Verified that the bilingual office tour, sample report and return to reception work with the updated team profile pages in the same preview build. The pricing analyst is labeled Coming soon and its profile offers no active hiring control. The checks ran locally in Chrome desktop and mobile emulation.
