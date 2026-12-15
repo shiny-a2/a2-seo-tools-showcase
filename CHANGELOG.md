@@ -1,3 +1,9 @@
+## 2026-12-15 · Guided 3D Workspace preview candidate
+
+The bilingual Workspace guide now highlights the control visitors can actually use at each step, from the department button to the specialist's catalogue and skill picker. Visitors can skip guidance, retrace the tour, and reopen the catalogue while keeping their choices. The guidance uses a steady highlight and works with reduced motion.
+
+Validated locally in English and Persian with desktop Chrome and mobile emulation. This is a review candidate pending integration.
+
 ## 2026-12-15 · Integrated graphics and protected office preview
 
 Integrated the reviewed interactive entrance, standing characters, department selection, continuous camera movement, 3D catalogue and local-time lighting into the existing preview. Persian public and private surfaces use the supplied IRANYekan font; English retains a Latin fallback. The existing budget controls, durable trial data and restricted office remain intact. The catalogue still distinguishes the one available trial route from future departments.
