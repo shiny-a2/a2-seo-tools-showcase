@@ -1,3 +1,7 @@
+## 2026-12-15 · Sample report and return to reception
+
+The Workspace preview candidate lets visitors open the fictional inventory report directly from the specialist's setup sheet and return to the reception advisor in the same room. Reopening the catalogue preserves their selected department and skills. The flow was verified in Persian and English using Chrome desktop and mobile emulation and is pending integration.
+
 ## 2026-12-15 · Guided 3D Workspace preview candidate
 
 The bilingual Workspace guide now highlights the control visitors can actually use at each step, from the department button to the specialist's catalogue and skill picker. Visitors can skip guidance, retrace the tour, and reopen the catalogue while keeping their choices. The guidance uses a steady highlight and works with reduced motion.
