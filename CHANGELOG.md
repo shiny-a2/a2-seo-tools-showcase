@@ -1,3 +1,7 @@
+## 2026-12-16 · Repeatable Workspace preview assets
+
+Fixed the browser settings used to generate the preview’s still images. Three local builds produced the same 31 files byte for byte. The interactive 3D scene was unchanged, and the fallback entrance passed in Persian and English with WebGL disabled.
+
 ## 2026-12-16 · Reconciled Workspace review candidate
 
 Verified the bilingual 3D report journey alongside the existing trial quote breakdown on the role pages in one pinned review candidate. The quote examples use the shared trial rules, and unavailable roles retain disabled hiring controls. Public tour validation ran locally in Chrome desktop and mobile emulation.
