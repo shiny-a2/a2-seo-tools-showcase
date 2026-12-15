@@ -1,3 +1,7 @@
+## 2026-12-16 · Workspace tour resumes after a resize
+
+Changing the viewport height or rotating an emulated phone preserves the tour’s current position and destination, including while paused. The visitor can resume to the intended stop, and direct navigation remains available. Verified in the Persian and English Chrome preview on desktop and emulated mobile.
+
 ## 2026-12-16 · Repeatable Workspace preview assets
 
 Fixed the browser settings used to generate the preview’s still images. Three local builds produced the same 31 files byte for byte. The interactive 3D scene was unchanged, and the fallback entrance passed in Persian and English with WebGL disabled.
