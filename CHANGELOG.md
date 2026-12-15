@@ -1,3 +1,7 @@
+## 2026-12-15 · Workspace frame timing diagnostics
+
+Extended the preview benchmark to distinguish the first observed scroll and active rendered frame from the longest frame interval. Three paired local Chrome mobile-emulation runs kept 95th-percentile intervals at 16.7–16.8 ms. Worst intervals varied across runs. The measurements guide further profiling and do not establish performance on a physical phone.
+
 ## 2026-12-15 · Sample report and return to reception
 
 The Workspace preview candidate lets visitors open the fictional inventory report directly from the specialist's setup sheet and return to the reception advisor in the same room. Reopening the catalogue preserves their selected department and skills. The flow was verified in Persian and English using Chrome desktop and mobile emulation and is pending integration.
