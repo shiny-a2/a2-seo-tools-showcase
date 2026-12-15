@@ -1,3 +1,7 @@
+## 2026-12-16 · Workspace tour and profile compatibility
+
+Verified that the bilingual office tour, sample report and return to reception work with the updated team profile pages in the same preview build. The pricing analyst is labeled Coming soon and its profile offers no active hiring control. The checks ran locally in Chrome desktop and mobile emulation.
+
 ## 2026-12-15 · Workspace frame timing diagnostics
 
 Extended the preview benchmark to distinguish the first observed scroll and active rendered frame from the longest frame interval. Three paired local Chrome mobile-emulation runs kept 95th-percentile intervals at 16.7–16.8 ms. Worst intervals varied across runs. The measurements guide further profiling and do not establish performance on a physical phone.
