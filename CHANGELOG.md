@@ -1,3 +1,7 @@
+## 2026-12-16 · Workspace lighting follows the local clock
+
+The public 3D tour now switches to its daylight preset at 06:00 and its evening preset at 18:00 while the tour stays open. Returning to a backgrounded tab applies the current preset without restarting the tour. Local Chrome and WebKit tests verified both transitions.
+
 ## 2026-12-16 · Read the Workspace report without opening employee details
 
 The sample report shows the counts for prior records, matches and unknowns directly in the tour. The summary uses the same synthetic data as the 3D report and explains that an unknown result does not mean an item is out of stock. Local Chrome and WebKit tests verified the Persian and English layouts.
