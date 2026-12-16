@@ -1,3 +1,7 @@
+## 2026-12-16 · Open Workspace shortcuts beside the tour
+
+On short landscape screens, the expanded office shortcuts stay beside the department and report panels. Visitors can keep the shortcuts open while using the tour controls.
+
 ## 2026-12-16 · Continue to the selected Workspace department
 
 When visitors return to the department stop with Store Operations selected, the tour and Raha’s guide point to the specialist’s desk. New visitors still choose a department before continuing.
