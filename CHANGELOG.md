@@ -1,3 +1,7 @@
+## 2026-12-16 · Resume the Workspace tour after using settings
+
+Visitors can open the controls while the camera is paused and resume toward the original destination. Changing graphics settings or reading the guide keeps the camera on its paused view.
+
 ## 2026-12-16 · Keep the Workspace tour on the report while scrolling
 
 Scrolling past the end of the report panel keeps the current tour stop in view. Scrolling over the scene still moves the tour. Local landscape browser tests also covered the department and report actions in the 3D and still views.
