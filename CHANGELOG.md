@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep the keyboard path through rate review and terms
+
+When a rate is ready, keyboard focus moves to Continue if the visitor is still on the rate button. The confirmation step then focuses the terms checkbox.
+
 ## 2026-12-16 · Continue employee setup with the keyboard
 
 The employee setup sheet moves keyboard focus to the read-access checkbox on Permissions and to Check office rate on Cost. Visitors can reach the required action as soon as the step opens.
