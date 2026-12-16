@@ -1,3 +1,7 @@
+## 2026-12-16 · Check retained memory after repeated Workspace report visits
+
+The local browser check repeats the report and setup flow, then samples retained JavaScript heap and DOM counts between groups of trips. Collection runs outside frame timing so that ordinary interaction and retained memory can be assessed separately.
+
 ## 2026-12-16 · Measure Workspace startup and repeated tour trips separately
 
 The local browser check records startup and the camera trips to the catalogue, report and reception separately. It captures frame timing and memory samples across four trips so that first-load delays can be compared with the tour itself.
