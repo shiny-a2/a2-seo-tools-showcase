@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep the Workspace tour on the report while scrolling
+
+Scrolling past the end of the report panel keeps the current tour stop in view. Scrolling over the scene still moves the tour. Local landscape browser tests also covered the department and report actions in the 3D and still views.
+
 ## 2026-12-16 · Follow the Workspace guide with the keyboard
 
 Starting Raha’s guide with the keyboard moves focus to the department choice when the camera arrives. Show me focuses the highlighted action at the current stop. Visitors can also move focus during travel and keep their new position.
