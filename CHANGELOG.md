@@ -1,3 +1,7 @@
+## 2026-12-16 · Continue from the Workspace tour skip with the keyboard
+
+Skip tour moves keyboard focus to the department choice. When the visitor has already chosen Store Operations, focus goes to the action that leads to the specialist’s desk.
+
 ## 2026-12-16 · Focus the Workspace report when turning pages by keyboard
 
 Opening the report with the tour’s page controls moves keyboard focus to the report summary. Visitors who move focus during the camera trip keep the control they chose.
