@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep the tour destination when reduced motion is enabled
+
+Enabling reduced motion during camera travel takes the visitor directly to the selected stop. A paused camera keeps its position and moves only when the visitor resumes. Local Chrome and WebKit tests verified the preference change in both states.
+
 ## 2026-12-16 · Workspace camera travel resumes after switching tabs
 
 The public tour continues toward the same destination when visitors return after switching tabs. A deliberately paused tour stays paused and keeps its destination until visitors resume. Local Chrome and WebKit tests checked both paths with simulated browser lifecycle events.
