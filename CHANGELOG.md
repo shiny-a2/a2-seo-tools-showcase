@@ -1,3 +1,7 @@
+## 2026-12-16 · Measure Workspace startup and repeated tour trips separately
+
+The local browser check records startup and the camera trips to the catalogue, report and reception separately. It captures frame timing and memory samples across four trips so that first-load delays can be compared with the tour itself.
+
 ## 2026-12-16 · Keep Raha’s instructions available to assistive technology
 
 The guide exposes its current instruction while the guide panel is closed. The instruction follows the highlighted step through departments, catalogue, setup and the sample report.
