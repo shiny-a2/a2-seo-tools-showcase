@@ -1,3 +1,7 @@
+## 2026-12-16 · Measure frame timing with the Workspace camera held at reception
+
+The local browser check can keep the camera at reception with the scene still rendering. This gives the scrolling tour a second comparison alongside the blank-page sample.
+
 ## 2026-12-16 · Compare Workspace frame delays with a blank page
 
 The local performance check records gaps between browser animation callbacks and measures an equally long blank-page sample. It also reports whether long tasks overlap a gap, so a steady frame-time percentile does not hide isolated stalls.
