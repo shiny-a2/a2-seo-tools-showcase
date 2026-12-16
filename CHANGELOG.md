@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep the Workspace camera moving while using Tab
+
+Tab and Shift+Tab move keyboard focus while the camera continues toward the selected stop. The guide respects the control the visitor moves to during the trip.
+
 ## 2026-12-16 · Resume the Workspace tour after using settings
 
 Visitors can open the controls while the camera is paused and resume toward the original destination. Changing graphics settings or reading the guide keeps the camera on its paused view.
