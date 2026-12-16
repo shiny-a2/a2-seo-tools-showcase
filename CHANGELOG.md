@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep keyboard focus when opening the specialist route
+
+Activating Store specialist from the lobby keeps keyboard focus within the tour. On arrival, visitors can choose Store Operations or continue to the desk if they have already selected it.
+
 ## 2026-12-16 · Measure frame timing with the Workspace camera held at reception
 
 The local browser check can keep the camera at reception with the scene still rendering. This gives the scrolling tour a second comparison alongside the blank-page sample.
