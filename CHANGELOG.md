@@ -1,3 +1,7 @@
+## 2026-12-16 · Workspace camera travel resumes after switching tabs
+
+The public tour continues toward the same destination when visitors return after switching tabs. A deliberately paused tour stays paused and keeps its destination until visitors resume. Local Chrome and WebKit tests checked both paths with simulated browser lifecycle events.
+
 ## 2026-12-16 · Workspace lighting follows the local clock
 
 The public 3D tour now switches to its daylight preset at 06:00 and its evening preset at 18:00 while the tour stays open. Returning to a backgrounded tab applies the current preset without restarting the tour. Local Chrome and WebKit tests verified both transitions.
