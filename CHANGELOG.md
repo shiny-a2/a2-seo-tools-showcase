@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep Workspace report controls visible in compact portrait
+
+At 320×568, the sample report gives the action row enough height for the full controls. The summary stays with the actions and the buttons keep their touch targets.
+
 ## 2026-12-16 · Fit Workspace report controls on narrower landscape screens
 
 The report card uses tighter vertical spacing and a shorter Employee details label. Continue setup, Employee details and Return to Raha fit fully in the tested 568×320 layout.
