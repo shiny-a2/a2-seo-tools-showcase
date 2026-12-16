@@ -1,3 +1,7 @@
+## 2026-12-16 · Resume Workspace setup from the sample report
+
+Visitors who open the sample report from setup can use Continue setup to return to the same step and keep their selected skills. The guide highlights the continuation, and visitors can still return to reception. The flow passed local Chrome and WebKit checks in Persian and English.
+
 ## 2026-12-16 · Browser Back resumes the Workspace catalogue
 
 After opening the desk for an accepted trial, visitors can use Browser Back to return to the same catalogue stop and reopen the desk without starting the acceptance steps again. Local Chrome and WebKit checks covered desktop and emulated touch, with reduced motion enabled for the touch return.
