@@ -1,3 +1,7 @@
+## 2026-12-16 · Open the employee desk after accepting a trial
+
+The Workspace confirmation link now opens the accepted employee’s desk even if the visitor last used another office panel. Local Chrome and WebKit tests followed the link, verified the same trial order and checked that opening the desk did not start work or create another grant.
+
 ## 2026-12-16 · Expired trial estimates require a fresh check
 
 Workspace keeps a valid quote visible when visitors go back. When the quote expires, the cost step asks for a fresh rate and the visitor must confirm the terms again. Local Chrome and WebKit tests verified the expiry boundary and recorded one trial grant only after a fresh quote and explicit consent.
