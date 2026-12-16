@@ -1,3 +1,7 @@
+## 2026-12-16 · Follow the Workspace guide with the keyboard
+
+Starting Raha’s guide with the keyboard moves focus to the department choice when the camera arrives. Show me focuses the highlighted action at the current stop. Visitors can also move focus during travel and keep their new position.
+
 ## 2026-12-16 · Move keyboard focus to the Workspace sample report
 
 Opening the sample report from setup with the keyboard now focuses the report summary. Visitors can read the sample, continue setup or return to reception using the keyboard. Local Chromium and WebKit checks covered Persian and English in the 3D and still views.
