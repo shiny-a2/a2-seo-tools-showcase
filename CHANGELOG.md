@@ -1,3 +1,7 @@
+## 2026-12-16 · Fit Workspace report controls on narrower landscape screens
+
+The report card uses tighter vertical spacing and a shorter Employee details label. Continue setup, Employee details and Return to Raha fit fully in the tested 568×320 layout.
+
 ## 2026-12-16 · Make the next Workspace report action easier to find
 
 The sample report places the main action beside its summary and groups the employee details and return controls below it. Page navigation uses a quieter style and stays together on mobile.
