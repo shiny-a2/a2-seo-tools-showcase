@@ -1,3 +1,7 @@
+## 2026-12-16 · Open the Workspace report at the summary
+
+The sample report opens at the top, even after visitors scroll through catalogue details. The report panel remains independently scrollable after it opens.
+
 ## 2026-12-16 · Close Workspace tour panels with Escape
 
 Press Escape from inside Quick office access, Raha’s guide or Settings to close that panel. Keyboard focus returns to the panel’s heading so the visitor can continue through the tour.
