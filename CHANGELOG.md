@@ -1,3 +1,7 @@
+## 2026-12-16 · Browser Back resumes the Workspace catalogue
+
+After opening the desk for an accepted trial, visitors can use Browser Back to return to the same catalogue stop and reopen the desk without starting the acceptance steps again. Local Chrome and WebKit checks covered desktop and emulated touch, with reduced motion enabled for the touch return.
+
 ## 2026-12-16 · Open the employee desk after accepting a trial
 
 The Workspace confirmation link now opens the accepted employee’s desk even if the visitor last used another office panel. Local Chrome and WebKit tests followed the link, verified the same trial order and checked that opening the desk did not start work or create another grant.
