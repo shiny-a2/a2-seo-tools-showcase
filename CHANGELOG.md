@@ -1,3 +1,7 @@
+## 2026-12-16 · Continue employee setup with the keyboard
+
+The employee setup sheet moves keyboard focus to the read-access checkbox on Permissions and to Check office rate on Cost. Visitors can reach the required action as soon as the step opens.
+
 ## 2026-12-16 · Reveal Raha’s highlighted action inside the report
 
 When a report action is below the visible area, Show me scrolls the report panel to that action. The office camera keeps its position.
