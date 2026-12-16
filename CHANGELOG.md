@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep Raha’s instructions available to assistive technology
+
+The guide exposes its current instruction while the guide panel is closed. The instruction follows the highlighted step through departments, catalogue, setup and the sample report.
+
 ## 2026-12-16 · Open the Workspace report at the summary
 
 The sample report opens at the top, even after visitors scroll through catalogue details. The report panel remains independently scrollable after it opens.
