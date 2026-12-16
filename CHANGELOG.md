@@ -1,3 +1,7 @@
+## 2026-12-16 · Move keyboard focus to the Workspace sample report
+
+Opening the sample report from setup with the keyboard now focuses the report summary. Visitors can read the sample, continue setup or return to reception using the keyboard. Local Chromium and WebKit checks covered Persian and English in the 3D and still views.
+
 ## 2026-12-16 · Keep the Workspace tour usable in short landscape windows
 
 The department and catalogue panels sit beside the shortcuts in short landscape layouts. Visitors can select a department, open the sample report and return to setup or reception without a shortcut covering the action. Local Chromium and WebKit checks used landscape mobile emulation.
