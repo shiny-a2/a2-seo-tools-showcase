@@ -1,3 +1,7 @@
+## 2026-12-16 · Use the guided Workspace tour without WebGL
+
+When the 3D view cannot start, the still view now keeps the guide, catalogue, sample report and trial setup available. Visitors can continue with touch or keyboard. Local Chrome and WebKit tests covered the report return and the isolated trial-to-desk path.
+
 ## 2026-12-16 · Keep the Workspace tour on course after WebGL recovery
 
 If WebGL temporarily becomes unavailable, the tour keeps its current destination. Once graphics return, an active tour continues and a paused tour waits for Resume. Local Chromium tests exercised context loss and recovery in desktop and emulated mobile layouts.
