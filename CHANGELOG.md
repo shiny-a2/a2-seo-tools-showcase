@@ -1,3 +1,7 @@
+## 2026-12-16 · Expired trial estimates require a fresh check
+
+Workspace keeps a valid quote visible when visitors go back. When the quote expires, the cost step asks for a fresh rate and the visitor must confirm the terms again. Local Chrome and WebKit tests verified the expiry boundary and recorded one trial grant only after a fresh quote and explicit consent.
+
 ## 2026-12-16 · Trial estimate stays visible when going back
 
 Returning from the Workspace confirmation step now restores the current hourly rate, ten-minute estimate and validity time. Checking the rate again replaces the earlier summary. The local browser tests preserve the separate terms confirmation and verify one trial grant per run.
