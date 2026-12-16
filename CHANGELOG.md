@@ -1,3 +1,7 @@
+## 2026-12-16 · Reveal Raha’s highlighted action inside the report
+
+When a report action is below the visible area, Show me scrolls the report panel to that action. The office camera keeps its position.
+
 ## 2026-12-16 · Keep keyboard focus when opening the specialist route
 
 Activating Store specialist from the lobby keeps keyboard focus within the tour. On arrival, visitors can choose Store Operations or continue to the desk if they have already selected it.
