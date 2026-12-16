@@ -1,3 +1,7 @@
+## 2026-12-16 · Keep the Workspace tour on course after WebGL recovery
+
+If WebGL temporarily becomes unavailable, the tour keeps its current destination. Once graphics return, an active tour continues and a paused tour waits for Resume. Local Chromium tests exercised context loss and recovery in desktop and emulated mobile layouts.
+
 ## 2026-12-16 · Keep the tour destination when reduced motion is enabled
 
 Enabling reduced motion during camera travel takes the visitor directly to the selected stop. A paused camera keeps its position and moves only when the visitor resumes. Local Chrome and WebKit tests verified the preference change in both states.
