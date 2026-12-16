@@ -1,3 +1,7 @@
+## 2026-12-16 · Compare Workspace frame delays with a blank page
+
+The local performance check records gaps between browser animation callbacks and measures an equally long blank-page sample. It also reports whether long tasks overlap a gap, so a steady frame-time percentile does not hide isolated stalls.
+
 ## 2026-12-16 · Continue from the Workspace tour skip with the keyboard
 
 Skip tour moves keyboard focus to the department choice. When the visitor has already chosen Store Operations, focus goes to the action that leads to the specialist’s desk.
