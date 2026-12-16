@@ -1,3 +1,7 @@
+## 2026-12-16 · Trial estimate stays visible when going back
+
+Returning from the Workspace confirmation step now restores the current hourly rate, ten-minute estimate and validity time. Checking the rate again replaces the earlier summary. The local browser tests preserve the separate terms confirmation and verify one trial grant per run.
+
 ## 2026-12-16 · Trial quote and consent checks in two browser engines
 
 Verified the Workspace catalogue’s itemized trial estimate and explicit consent flow in Chrome and Playwright WebKit. Each local run displayed the fixture-backed hourly rate and estimate, then created one trial grant after confirmation. The rehearsal used a disposable backend and local HTTPS; it activated no live charge or customer account.
