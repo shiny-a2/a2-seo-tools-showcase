@@ -1,3 +1,7 @@
+## 2026-12-16 · Read the Workspace report without opening employee details
+
+The sample report shows the counts for prior records, matches and unknowns directly in the tour. The summary uses the same synthetic data as the 3D report and explains that an unknown result does not mean an item is out of stock. Local Chrome and WebKit tests verified the Persian and English layouts.
+
 ## 2026-12-16 · Resume Workspace setup from the sample report
 
 Visitors who open the sample report from setup can use Continue setup to return to the same step and keep their selected skills. The guide highlights the continuation, and visitors can still return to reception. The flow passed local Chrome and WebKit checks in Persian and English.
