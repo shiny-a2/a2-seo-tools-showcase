@@ -1,3 +1,7 @@
+## 2026-12-16 · Stay at the same tour stop when switching languages
+
+Switching between Persian and English keeps the visitor at the same public Workspace stop and retains the selected department. Local Chromium and WebKit tests covered both switch directions in the 3D and still views, including returning from the sample report.
+
 ## 2026-12-16 · Keep keyboard focus on the next Workspace action
 
 Keyboard focus now follows the Workspace tour from reception to department selection, catalogue entry and the skill picker. The sequence works in both the 3D and still views and was checked locally in Chromium and WebKit.
