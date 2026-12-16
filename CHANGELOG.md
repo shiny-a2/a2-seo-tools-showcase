@@ -1,3 +1,7 @@
+## 2026-12-16 · Make the next Workspace report action easier to find
+
+The sample report places the main action beside its summary and groups the employee details and return controls below it. Page navigation uses a quieter style and stays together on mobile.
+
 ## 2026-12-16 · Check retained memory after repeated Workspace report visits
 
 The local browser check repeats the report and setup flow, then samples retained JavaScript heap and DOM counts between groups of trips. Collection runs outside frame timing so that ordinary interaction and retained memory can be assessed separately.
