@@ -1,3 +1,7 @@
+## 2026-12-16 · Continue to the selected Workspace department
+
+When visitors return to the department stop with Store Operations selected, the tour and Raha’s guide point to the specialist’s desk. New visitors still choose a department before continuing.
+
 ## 2026-12-16 · Keep the Workspace camera moving while using Tab
 
 Tab and Shift+Tab move keyboard focus while the camera continues toward the selected stop. The guide respects the control the visitor moves to during the trip.
