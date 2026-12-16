@@ -1,3 +1,7 @@
+## 2026-12-16 · Focus the Workspace report when turning pages by keyboard
+
+Opening the report with the tour’s page controls moves keyboard focus to the report summary. Visitors who move focus during the camera trip keep the control they chose.
+
 ## 2026-12-16 · Keep Workspace report controls visible in compact portrait
 
 At 320×568, the sample report gives the action row enough height for the full controls. The summary stays with the actions and the buttons keep their touch targets.
