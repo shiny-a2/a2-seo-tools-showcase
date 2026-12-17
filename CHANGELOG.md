@@ -1,3 +1,7 @@
+## 2026-12-17 · Size the Workspace drawing buffer once at startup
+
+A preview candidate sets the initial drawing-buffer dimensions and pixel ratio together. It keeps the same target resolution and leaves later resizing and quality controls on their existing paths.
+
 ## 2026-12-17 · Prepare the matching Workspace panorama at startup
 
 A preview candidate initializes the scene with the current lighting period, so a daytime visit can skip constructing a dusk panorama that would immediately be replaced. The same panorama assets and day-to-night transition remain in use.
