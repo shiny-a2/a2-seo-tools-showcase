@@ -1,3 +1,7 @@
+## 2026-12-17 · Reuse calculations when generating the Workspace limestone finish
+
+A local candidate generates the same limestone pixels using precomputed row and column values. The texture keeps its existing resolution, colors and grain.
+
 ## 2026-12-17 · Measure Workspace time to the first canvas frame
 
 The local startup check records when the first scene frame is drawn and can capture a browser CPU profile from navigation through that frame. This separates initial scene construction from steady tour timing.
