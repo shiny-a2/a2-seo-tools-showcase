@@ -1,3 +1,7 @@
+## 2026-12-17 · Recover keyboard focus after a Workspace rate expires
+
+When an expired rate removes the focused terms control or disables confirmation, focus returns to Check office rate. Focus stays on Back if that button was in use.
+
 ## 2026-12-16 · Keep the keyboard path through rate review and terms
 
 When a rate is ready, keyboard focus moves to Continue if the visitor is still on the rate button. The confirmation step then focuses the terms checkbox.
