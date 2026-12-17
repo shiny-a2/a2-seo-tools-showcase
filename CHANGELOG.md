@@ -1,3 +1,7 @@
+## 2026-12-17 · Connect Workspace frame gaps to browser timing
+
+The local performance check links gaps between animation callbacks to the browser’s long-frame timing when available. That timing can identify which script or part of rendering ran near a stall.
+
 ## 2026-12-17 · Recover keyboard focus after a Workspace confirmation fails
 
 If trial confirmation is rejected, the rate check becomes the next keyboard action. A fresh rate and explicit acceptance of its terms are required before trying again.
