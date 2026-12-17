@@ -1,3 +1,7 @@
+## 2026-12-17 · Measure Workspace time to the first canvas frame
+
+The local startup check records when the first scene frame is drawn and can capture a browser CPU profile from navigation through that frame. This separates initial scene construction from steady tour timing.
+
 ## 2026-12-17 · Connect Workspace frame gaps to browser timing
 
 The local performance check links gaps between animation callbacks to the browser’s long-frame timing when available. That timing can identify which script or part of rendering ran near a stall.
