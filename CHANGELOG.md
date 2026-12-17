@@ -1,3 +1,7 @@
+## 2026-12-17 · Prepare the matching Workspace panorama at startup
+
+A preview candidate initializes the scene with the current lighting period, so a daytime visit can skip constructing a dusk panorama that would immediately be replaced. The same panorama assets and day-to-night transition remain in use.
+
 ## 2026-12-17 · Reuse calculations when generating the Workspace limestone finish
 
 A local candidate generates the same limestone pixels using precomputed row and column values. The texture keeps its existing resolution, colors and grain.
