@@ -1,3 +1,7 @@
+## 2026-12-17 · Recover keyboard focus after a Workspace confirmation fails
+
+If trial confirmation is rejected, the rate check becomes the next keyboard action. A fresh rate and explicit acceptance of its terms are required before trying again.
+
 ## 2026-12-17 · Recover keyboard focus after a Workspace rate expires
 
 When an expired rate removes the focused terms control or disables confirmation, focus returns to Check office rate. Focus stays on Back if that button was in use.
