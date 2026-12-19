@@ -1,3 +1,7 @@
+## 2026-12-19 · Keep the Workspace tour usable when catalogue data is unavailable
+
+The catalogue explains why setup is unavailable and links to the employee list. Visitors can still read the sample report and return to reception.
+
 ## 2026-12-19 · Open Store Operations while the Workspace catalogue loads
 
 Visitors can reach the specialist while the catalogue loads. Employee setup becomes available once the role and skills data is ready.
