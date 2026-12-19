@@ -1,3 +1,7 @@
+## 2026-12-19 · Keep the Workspace entrance reachable by keyboard
+
+When Previous returns to the office entrance, keyboard focus moves to Enter before Previous disappears.
+
 ## 2026-12-17 · Keep the Workspace sample report readable when turning pages
 
 The sample report opens with its details collapsed, so its actions fit beside the summary on short screens. Paging back restores the catalogue details and scroll position.
