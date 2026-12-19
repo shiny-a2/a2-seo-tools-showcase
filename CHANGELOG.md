@@ -1,3 +1,7 @@
+## 2026-12-19 · Close Workspace department and employee details with Escape
+
+Escape closes either disclosure and returns keyboard focus to its heading while the tour stays in place.
+
 ## 2026-12-19 · Keep the Workspace entrance reachable by keyboard
 
 When Previous returns to the office entrance, keyboard focus moves to Enter before Previous disappears.
