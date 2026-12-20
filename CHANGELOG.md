@@ -1,3 +1,7 @@
+## 2026-12-20 · Show when the Workspace catalogue is loading
+
+Visitors can see why employee setup is temporarily unavailable and read the sample report while the catalogue loads.
+
 ## 2026-12-20 · Point Workspace visitors to catalogue recovery
 
 The tour guide highlights Retry if catalogue loading fails. After recovery, it points back to employee setup.
