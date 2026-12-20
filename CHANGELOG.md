@@ -1,3 +1,7 @@
+## 2026-12-20 · Recover from a stalled Workspace catalogue request
+
+The catalogue offers an in-place retry when a request times out. Visitors can keep using the tour and sample report while loading.
+
 ## 2026-12-20 · Make Workspace catalogue recovery reachable by keyboard
 
 Opening the catalogue after a loading error brings Retry into view and gives it keyboard focus.
