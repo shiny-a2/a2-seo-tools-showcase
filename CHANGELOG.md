@@ -1,3 +1,7 @@
+## 2026-12-20 · Retry a failed Workspace catalogue load from the tour
+
+The catalogue offers a retry beside the employee directory link. Once the data is ready, visitors can continue setup from the same tour stop.
+
 ## 2026-12-19 · Keep the Workspace tour usable when catalogue data is unavailable
 
 The catalogue explains why setup is unavailable and links to the employee list. Visitors can still read the sample report and return to reception.
