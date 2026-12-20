@@ -1,3 +1,7 @@
+## 2026-12-20 · Make Workspace catalogue recovery reachable by keyboard
+
+Opening the catalogue after a loading error brings Retry into view and gives it keyboard focus.
+
 ## 2026-12-20 · Show when the Workspace catalogue is loading
 
 Visitors can see why employee setup is temporarily unavailable and read the sample report while the catalogue loads.
