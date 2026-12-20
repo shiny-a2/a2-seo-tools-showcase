@@ -1,3 +1,7 @@
+## 2026-12-20 · Point Workspace visitors to catalogue recovery
+
+The tour guide highlights Retry if catalogue loading fails. After recovery, it points back to employee setup.
+
 ## 2026-12-20 · Retry a failed Workspace catalogue load from the tour
 
 The catalogue offers a retry beside the employee directory link. Once the data is ready, visitors can continue setup from the same tour stop.
