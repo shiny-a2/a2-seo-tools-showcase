@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Compare the base rate with the cost of adding skills to a trial sales advisor. The Persian and English preview shows what one reply and a day of active work would cost in a fictional shop. You can change your choices or leave the review without placing an order.
+
 Follow an advisor to the store specialist and turn the catalogue page. A fictional example shows why missing entries need a review before anyone changes stock. The bilingual local preview also includes a text report.
 
 Try comparing two gifts in a fictional shop. See how the shipping method changes the choices that fit your budget. Review the second option to check the exact item. When delivery costs are missing, you can still see how much of the budget remains.
