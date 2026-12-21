@@ -2,6 +2,8 @@
 
 ## A2 Workspace · local review preview
 
+Try a question about price, stock, product selection or an exact reference before deciding whether to start a trial. The local demo uses a fictional shop. If a selected skill cannot support the answer, the preview directs the question to human review.
+
 Compare the base rate with the cost of adding skills to a trial sales advisor. The Persian and English preview shows what one reply and a day of active work would cost in a fictional shop. You can change your choices or leave the review without placing an order.
 
 Follow an advisor to the store specialist and turn the catalogue page. A fictional example shows why missing entries need a review before anyone changes stock. The bilingual local preview also includes a text report.

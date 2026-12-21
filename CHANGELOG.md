@@ -1,3 +1,7 @@
+## 2026-12-21 · Choose a sample question before starting a trial
+
+The Persian and English sales advisor profiles now show four sample questions. In the local trial office, changing a question or skill clears the previous answer. This keeps an earlier response from appearing under a different question. Trying a sample neither starts a contract nor charges the visitor.
+
 ## 2026-12-21 · Review trial costs before choosing a sales advisor
 
 The role pages link to skills and rates in the visitor’s language. The trial office shows the difference between the base rate and the selected options before consent. These examples use simulated activity and do not process payments.
