@@ -1,6 +1,8 @@
 # Catalog content and metadata maintenance
 
-## A2 Workspace · local review preview
+## A2 Workspace · interactive preview
+
+At Rad’s desk, try two fictional watch references that differ by one letter. An exact match comes with a sample source. A near match or incomplete evidence sends the question to a person for review. The bilingual exercise runs in the browser with sample data, without contacting a store.
 
 Try a question about price, stock, product selection or an exact reference before deciding whether to start a trial. The local demo uses a fictional shop. If a selected skill cannot support the answer, the preview directs the question to human review.
 

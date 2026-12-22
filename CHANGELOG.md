@@ -1,3 +1,7 @@
+## 2026-12-22 · G03.6-rad.1 · Check the model before recommending a watch
+
+The Persian and English Sales Advisor preview adds a keyboard-accessible desk with two sample watches. Try a missing source or a delayed reply to see when Rad withholds a recommendation. The examples use fictional data and do not place orders.
+
 ## 2026-12-21 · Choose a sample question before starting a trial
 
 The Persian and English sales advisor profiles now show four sample questions. In the local trial office, changing a question or skill clears the previous answer. This keeps an earlier response from appearing under a different question. Trying a sample neither starts a contract nor charges the visitor.
