@@ -1,3 +1,7 @@
+## G03.9-desk.1 · Direct access to the three office desks
+
+The English and Persian home pages open on the office floor. Select a desk to see its tools, or use the direct links while the scene loads. The original guided tour remains available. We checked keyboard navigation, reduced motion and touch at two viewport sizes in Chromium and WebKit.
+
 ## G03.8-jump.1 · Go straight to office services
 
 Visitors can now open the three desk links directly from the office entrance. The shortcut moves keyboard focus to the service list. Visitors who want to explore can still take the full tour. In local Chrome and WebKit tests with English and Persian layouts, the shortcut reached the service list in under 0.1 seconds, down from about 6.2 seconds. These timings measure the shortcut after the tour is ready.
