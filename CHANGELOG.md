@@ -1,3 +1,7 @@
+## G03.9-wpread.3 · Validate local WordPress snapshots before CSV comparison
+
+The local adapter compares a CSV with a WordPress connector snapshot and checks the source again after reading. Tests used two synthetic stores, including zero stock, revoked approvals and stale snapshots. No live account, product changes or charges are involved.
+
 ## G03.9-motion.2 · Animate desk selections in the Workspace lobby
 
 Rad nods, Saman types and Arad lifts his pen when visitors approach a desk. The camera keeps the artwork in view when users switch between desks. Motion stops when the scene is hidden and respects reduced motion preferences. Direct access to all three desk tools remains available.
