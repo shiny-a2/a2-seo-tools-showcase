@@ -1,3 +1,7 @@
+## G03.9-chat.2 · Start desk tasks with short commands and attachments
+
+Rad, Saman and Arad accept short commands in English and Persian. Pick a suggested action or attach a CSV from the first view. Processing stays in the browser, with no external model or account access.
+
 ## G03.9-single.1 · Compare inventory or prices from two-column reports
 
 Saman now compares two stock reports without a currency field or two price reports in a matching unit. Separate templates and exports preserve references and distinguish missing data from zero. The original three-column workflow remains the default. Files stay in the browser.
