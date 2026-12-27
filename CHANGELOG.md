@@ -1,3 +1,7 @@
+## G03.8-csv.1 · Start with a blank CSV
+
+The sales, pricing and website support desks now share a blank three-column template. Download it from any desk, enter one product per row and choose the price unit in the form. Guidance in Persian and English explains how to preserve leading zeroes. The template contains only column headings and downloads directly from the page.
+
 ## G03.8-find.1 · Find a reference in a large comparison
 
 Saman now finds a product reference across all four result groups, even if its row has not been displayed yet. Leading zeroes and digit forms stay distinct. The search runs in the browser, and downloading the full list of confirmed changes still works while viewing a single result. We checked 5,000-row reports in English and Persian on phone and desktop layouts.
