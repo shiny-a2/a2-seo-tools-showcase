@@ -1,3 +1,7 @@
+## G03.9-quote.3 · Saman cost estimates in local review
+
+A local office component separates one-time site setup from the estimated cost of active work. It withholds amounts when the duration, tariff or destination history is inconsistent. Tests used synthetic inputs in English and Persian. The component is awaiting service integration and cannot charge a wallet.
+
 ## G03.9-work.2 · Review file issues at the Saman desk
 
 The comparison shows which file needs attention and keeps its error visible while the other file changes. Conflicting price units are flagged before comparison. Users can return to their inputs, review valid changes and download a report. Choosing another file clears the old download. Processing stays in the browser.
