@@ -1,3 +1,7 @@
+## G03.9-map.2 · Choose columns for each inventory file
+
+Saman now handles CSV exports with extra columns or different separators. Users preview and confirm the reference, price and stock columns for each file before comparing. Uneven rows are rejected to prevent prices and quantities from shifting. Standard three-column files keep their direct workflow. The comparison runs in the browser without updating a store.
+
 ## G03.9-quote.5 · Cost estimates at the Saman desk
 
 In isolated testing, the authenticated desk now separates a one-time design estimate from charges for active time. The screen clears old amounts and rejects conflicting or expired estimates. The check starts no work and makes no debit. Live use still requires an approved rate source and a separate rollout.
