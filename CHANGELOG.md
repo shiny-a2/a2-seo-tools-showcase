@@ -1,3 +1,7 @@
+## G03.9-single.1 · Compare inventory or prices from two-column reports
+
+Saman now compares two stock reports without a currency field or two price reports in a matching unit. Separate templates and exports preserve references and distinguish missing data from zero. The original three-column workflow remains the default. Files stay in the browser.
+
 ## G03.9-skills.5 · Preview optional skills at one Saman desk
 
 The desk shows a single base rate, hourly additions for selected skills and active-time estimates. It withholds inconsistent history and separates setup costs. Verified in an isolated office. Live prices, account changes and debits remain disabled for this feature.
