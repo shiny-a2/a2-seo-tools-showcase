@@ -1,3 +1,7 @@
+## G03.8-file.1 · Resume a direct CSV review
+
+In local tests, Saman resumed an interrupted inventory review using a file filled from the shared CSV template. Direct uploads and bot attachments kept separate receipts even when the files were identical. The review preserved leading zeroes, distinguished zero stock from a missing quantity and checked prices in rials and tomans. We used synthetic data. Store updates and billing remain disconnected.
+
 ## G03.8-csv.1 · Start with a blank CSV
 
 The sales, pricing and website support desks now share a blank three-column template. Download it from any desk, enter one product per row and choose the price unit in the form. Guidance in Persian and English explains how to preserve leading zeroes. The template contains only column headings and downloads directly from the page.
