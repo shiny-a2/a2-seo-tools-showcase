@@ -1,3 +1,7 @@
+## G03.9-wpbatch.2 · Check complete file coverage across WordPress sections
+
+Saman can preview one file against multiple separately authorized sections in local testing. Missing or expired sections stop the comparison. Verified with synthetic stores and up to 5,000 products. No live store connection or writes.
+
 ## G03.9-phrase.5 · Use everyday requests at three Workspace desks
 
 The three desks recognize a limited set of Persian and English requests for file comparisons and lookups. Quotation marks distinguish word-only references from instructions. Processing stays in the browser.
