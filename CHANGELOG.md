@@ -1,3 +1,7 @@
+## G03.9-phrase.5 · Use everyday requests at three Workspace desks
+
+The three desks recognize a limited set of Persian and English requests for file comparisons and lookups. Quotation marks distinguish word-only references from instructions. Processing stays in the browser.
+
 ## G03.9-wpcheck.2 · Recheck WordPress comparisons before further review
 
 A second read checks for changed prices or stock after a file preview. Replayed snapshots require a fresh comparison. Tested with synthetic stores only. No live store connection, writes or charges.
