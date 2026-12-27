@@ -1,3 +1,7 @@
+## G03.9-focus.1 · Filter and export confirmed changes at the Saman desk
+
+Review price changes, stock changes or both from one desk. The exported columns and reasons follow the selection. Missing references remain unknown and files stay in the browser.
+
 ## G03.9-map.2 · Choose columns for each inventory file
 
 Saman now handles CSV exports with extra columns or different separators. Users preview and confirm the reference, price and stock columns for each file before comparing. Uneven rows are rejected to prevent prices and quantities from shifting. Standard three-column files keep their direct workflow. The comparison runs in the browser without updating a store.
