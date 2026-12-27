@@ -1,3 +1,7 @@
+## G03.8-site.1 · Check the source of a stock report
+
+Saman can now preview a report from a previously configured website extractor in local tests. It checks which office and site each saved run belongs to before reusing a result. Inconsistent records stop the preview. Tests used synthetic data and a stand-in for the trusted office record. Live extraction, store updates and billing remain disconnected.
+
 ## G03.8-input.1 · Review incoming inventory reports
 
 Saman can now preview changes from an API report or a CSV attachment supplied through a bot. Ambiguous numbers and repeated fields stop the preview. Product references keep their leading zeroes, and an explicit stock count of zero stays distinct from a missing value. Tests used synthetic inputs. This adapter does not connect accounts, update a store or charge a wallet.
