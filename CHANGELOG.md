@@ -1,3 +1,7 @@
+## G03.9-aidesk.5 · Separate optional model estimates from staff rates
+
+A local check previews estimated model costs in USD separately from active time in tomans. It requires a valid matching contract and explicit skill selection. Tested with synthetic data. No model calls, charges or live deployment.
+
 ## G03.9-chat.2 · Start desk tasks with short commands and attachments
 
 Rad, Saman and Arad accept short commands in English and Persian. Pick a suggested action or attach a CSV from the first view. Processing stays in the browser, with no external model or account access.
