@@ -1,3 +1,7 @@
+## G03.9-art.1 · A clearer view of the three workstations
+
+The Workspace home now gives each teammate distinct equipment and a clearer working posture. More of the office fits above the fold on small screens. In the 390 px browser layout the header shrank from 157 to 55 px, with smaller first-load assets. The existing tour and file tools remain unchanged.
+
 ## G03.9-office-ui.1 · Private Saman desk in local review
 
 The bilingual office interface supports a file handoff and result retrieval. Returning to the tab hides previous amounts and rechecks the selected office before showing them again. Verified with simulated responses in mobile and desktop browsers. Live availability still depends on service integration and validation.
