@@ -1,3 +1,7 @@
+## G03.9-columns.1 · Allow either column order in Saman comparisons
+
+Saman reads reference and price or stock in either order in each CSV. Explicit Persian and English headers remove the need to rearrange exports. Ambiguous headers are rejected before results can be downloaded.
+
 ## G03.9-attach.2 · Keep selected files when switching Saman comparison modes
 
 Users can choose files before or after their comparison request. Replacing a file requires a fresh currency selection for that file. Processing stays in the browser.
