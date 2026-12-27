@@ -1,6 +1,12 @@
 # Catalog content and metadata maintenance
 
-## A2 Workspace · interactive preview
+## A2 Workspace · Office and website support
+
+[Open the office](https://workspace.amiraliyaghouti.com/) or [visit the Persian office](https://workspace.amiraliyaghouti.com/fa/). Select a desk to see the person’s role and available tools. Return to the overview with Escape.
+
+[Saman’s desk](https://workspace.amiraliyaghouti.com/team/website-support/) compares two UTF-8 CSV files in the browser. Use the same price unit for both and include reference, price and stock columns. Review changed, unknown, disputed and unchanged rows separately. The download includes only confirmed differences. A missing row does not set stock to zero. No file is sent to a store.
+
+### Other role previews
 
 At Rad’s desk, try two fictional watch references that differ by one letter. An exact match comes with a sample source. A near match or incomplete evidence sends the question to a person for review. The bilingual exercise runs in the browser with sample data, without contacting a store.
 

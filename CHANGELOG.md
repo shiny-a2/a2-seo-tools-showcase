@@ -1,3 +1,11 @@
+## G03.7 · Open office and file comparison
+
+A lighter bilingual office opens directly on the team. Select an employee or use the keyboard to focus a desk and open its panel. Website Support now processes the visitor’s own price and stock files locally, separates incomplete and duplicate records, and exports reviewed differences.
+
+- The report work started with a fixed set of eight cases. The public file tool handles user-selected records and rejects incompatible units.
+- The integration library checks source and destination revisions before proposing updates. It keeps setup and active-time estimates separate and rejects expired or repeated work. These are local integration checks. They do not charge a wallet or change a store.
+- A WordPress connector candidate can export regular prices and tracked quantities for selected products under administrator controls. Installation and store automation remain separate steps.
+
 ## 2026-12-22 · G03.6-rad.1 · Check the model before recommending a watch
 
 The Persian and English Sales Advisor preview adds a keyboard-accessible desk with two sample watches. Try a missing source or a delayed reply to see when Rad withholds a recommendation. The examples use fictional data and do not place orders.
