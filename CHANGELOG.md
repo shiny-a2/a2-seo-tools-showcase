@@ -1,3 +1,7 @@
+## G03.8-find.1 · Find a reference in a large comparison
+
+Saman now finds a product reference across all four result groups, even if its row has not been displayed yet. Leading zeroes and digit forms stay distinct. The search runs in the browser, and downloading the full list of confirmed changes still works while viewing a single result. We checked 5,000-row reports in English and Persian on phone and desktop layouts.
+
 ## G03.8-preflight.1 · Recheck inventory before acting
 
 Saman can recheck a saved proposal against a newer inventory snapshot without asking for the original report again. Changes to price, quantity or product identity stop the review. The check cannot update a store or authorize a write. We tested the three input paths with synthetic data and an offline transaction simulator.
