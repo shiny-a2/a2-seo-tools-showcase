@@ -1,3 +1,7 @@
+## G03.8-jump.1 · Go straight to office services
+
+Visitors can now open the three desk links directly from the office entrance. The shortcut moves keyboard focus to the service list. Visitors who want to explore can still take the full tour. In local Chrome and WebKit tests with English and Persian layouts, the shortcut reached the service list in under 0.1 seconds, down from about 6.2 seconds. These timings measure the shortcut after the tour is ready.
+
 ## G03.8-file.1 · Resume a direct CSV review
 
 In local tests, Saman resumed an interrupted inventory review using a file filled from the shared CSV template. Direct uploads and bot attachments kept separate receipts even when the files were identical. The review preserved leading zeroes, distinguished zero stock from a missing quantity and checked prices in rials and tomans. We used synthetic data. Store updates and billing remain disconnected.
