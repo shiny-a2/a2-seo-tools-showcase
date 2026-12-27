@@ -1,3 +1,7 @@
+## G03.9-wpfresh.5 · Recheck all sections of a WordPress comparison
+
+Saman can recheck one large file comparison without requesting the file again. Each section must be newer than the preview and consistent with it. Tested with synthetic stores only. No live store access, updates or charges.
+
 ## G03.9-wpbatch.2 · Check complete file coverage across WordPress sections
 
 Saman can preview one file against multiple separately authorized sections in local testing. Missing or expired sections stop the comparison. Verified with synthetic stores and up to 5,000 products. No live store connection or writes.
