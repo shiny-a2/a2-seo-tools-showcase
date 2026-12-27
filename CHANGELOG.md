@@ -1,3 +1,7 @@
+## G03.9-aipre.3 · Estimate model costs across skills
+
+A read-only check now compares optional model work against shared task and employee budgets. It distinguishes pending reservations from new estimates and flags conflicting records. Tested offline with synthetic inputs. No paid model calls or debits are enabled.
+
 ## G03.9-focus.1 · Filter and export confirmed changes at the Saman desk
 
 Review price changes, stock changes or both from one desk. The exported columns and reasons follow the selection. Missing references remain unknown and files stay in the browser.
