@@ -1,3 +1,7 @@
+## G03.9-team.2 · Open a desk directly from the employee directory
+
+Three quick links take visitors straight to the matching message field. The optional CSV guide now explains which files each desk accepts, including price-only and stock-only comparisons for Saman. Directory entries and desk logic are unchanged.
+
 ## G03.9-wpread.3 · Validate local WordPress snapshots before CSV comparison
 
 The local adapter compares a CSV with a WordPress connector snapshot and checks the source again after reading. Tests used two synthetic stores, including zero stock, revoked approvals and stale snapshots. No live account, product changes or charges are involved.
