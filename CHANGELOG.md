@@ -1,3 +1,7 @@
+## G03.9-wpcheck.2 · Recheck WordPress comparisons before further review
+
+A second read checks for changed prices or stock after a file preview. Replayed snapshots require a fresh comparison. Tested with synthetic stores only. No live store connection, writes or charges.
+
 ## G03.9-team.2 · Open a desk directly from the employee directory
 
 Three quick links take visitors straight to the matching message field. The optional CSV guide now explains which files each desk accepts, including price-only and stock-only comparisons for Saman. Directory entries and desk logic are unchanged.
