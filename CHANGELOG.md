@@ -1,3 +1,7 @@
+## G03.8-tour.1 · Explore the office at your own pace
+
+The office entrance introduces the three tools during a scroll-controlled tour. Visitors can reverse direction, pause or skip to services. The desk overview remains a direct route for returning visitors. The bilingual team directory now places file requirements and links to the working tools first.
+
 ## Connector 0.1.4 · Selected product reports
 
 The connector now preserves the product identifier, observation time and content revision for selected records while keeping the familiar three-column CSV. Invalid selections stop the whole read. This package passed isolated tests with simulated store data. A local file alone cannot authorize a store connection.
