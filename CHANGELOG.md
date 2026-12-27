@@ -1,3 +1,7 @@
+## G03.9-wpmetric.4 · Compare price or stock separately against WordPress snapshots
+
+Saman now checks two-column files against synthetic WordPress stores while preserving the other field exactly. Replays require the original comparison evidence. Tested locally in Persian and English, without live access or store updates.
+
 ## G03.9-wpfresh.5 · Recheck all sections of a WordPress comparison
 
 Saman can recheck one large file comparison without requesting the file again. Each section must be newer than the preview and consistent with it. Tested with synthetic stores only. No live store access, updates or charges.
