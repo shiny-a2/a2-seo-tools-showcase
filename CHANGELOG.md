@@ -1,3 +1,7 @@
+## G03.9-skills.5 · Preview optional skills at one Saman desk
+
+The desk shows a single base rate, hourly additions for selected skills and active-time estimates. It withholds inconsistent history and separates setup costs. Verified in an isolated office. Live prices, account changes and debits remain disabled for this feature.
+
 ## G03.9-aipre.3 · Estimate model costs across skills
 
 A read-only check now compares optional model work against shared task and employee budgets. It distinguishes pending reservations from new estimates and flags conflicting records. Tested offline with synthetic inputs. No paid model calls or debits are enabled.
