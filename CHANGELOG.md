@@ -1,3 +1,7 @@
+## G03.9-office-ui.1 · Private Saman desk in local review
+
+The bilingual office interface supports a file handoff and result retrieval. Returning to the tab hides previous amounts and rechecks the selected office before showing them again. Verified with simulated responses in mobile and desktop browsers. Live availability still depends on service integration and validation.
+
 ## G03.9-quote.3 · Saman cost estimates in local review
 
 A local office component separates one-time site setup from the estimated cost of active work. It withholds amounts when the duration, tariff or destination history is inconsistent. Tests used synthetic inputs in English and Persian. The component is awaiting service integration and cannot charge a wallet.
