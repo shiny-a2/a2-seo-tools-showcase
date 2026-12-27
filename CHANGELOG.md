@@ -1,3 +1,7 @@
+## G03.9-attach.2 · Keep selected files when switching Saman comparison modes
+
+Users can choose files before or after their comparison request. Replacing a file requires a fresh currency selection for that file. Processing stays in the browser.
+
 ## G03.9-wpmetric.4 · Compare price or stock separately against WordPress snapshots
 
 Saman now checks two-column files against synthetic WordPress stores while preserving the other field exactly. Replays require the original comparison evidence. Tested locally in Persian and English, without live access or store updates.
