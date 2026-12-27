@@ -1,3 +1,7 @@
+## G03.8-tour.2 · Lighter office entrance
+
+The tour uses smaller opening images for phone and desktop layouts. The desk overview and all three file tools remain accessible without navigating the animation. In controlled browser checks, the initial download fell by 38% on phone and 42% on desktop. Connection and rendering speed still affect how soon the tour responds.
+
 ## G03.8-tour.1 · Explore the office at your own pace
 
 The office entrance introduces the three tools during a scroll-controlled tour. Visitors can reverse direction, pause or skip to services. The desk overview remains a direct route for returning visitors. The bilingual team directory now places file requirements and links to the working tools first.
