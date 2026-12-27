@@ -1,3 +1,7 @@
+## G03.9-motion.2 · Animate desk selections in the Workspace lobby
+
+Rad nods, Saman types and Arad lifts his pen when visitors approach a desk. The camera keeps the artwork in view when users switch between desks. Motion stops when the scene is hidden and respects reduced motion preferences. Direct access to all three desk tools remains available.
+
 ## G03.9-aidesk.5 · Separate optional model estimates from staff rates
 
 A local check previews estimated model costs in USD separately from active time in tomans. It requires a valid matching contract and explicit skill selection. Tested with synthetic data. No model calls, charges or live deployment.
