@@ -1,3 +1,7 @@
+## G03.8-input.1 · Review incoming inventory reports
+
+Saman can now preview changes from an API report or a CSV attachment supplied through a bot. Ambiguous numbers and repeated fields stop the preview. Product references keep their leading zeroes, and an explicit stock count of zero stays distinct from a missing value. Tests used synthetic inputs. This adapter does not connect accounts, update a store or charge a wallet.
+
 ## G03.8-tour.2 · Lighter office entrance
 
 The tour uses smaller opening images for phone and desktop layouts. The desk overview and all three file tools remain accessible without navigating the animation. In controlled browser checks, the initial download fell by 38% on phone and 42% on desktop. Connection and rendering speed still affect how soon the tour responds.
