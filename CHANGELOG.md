@@ -1,3 +1,7 @@
+## G03.9-quote.5 · Cost estimates at the Saman desk
+
+In isolated testing, the authenticated desk now separates a one-time design estimate from charges for active time. The screen clears old amounts and rejects conflicting or expired estimates. The check starts no work and makes no debit. Live use still requires an approved rate source and a separate rollout.
+
 ## G03.9-art.1 · A clearer view of the three workstations
 
 The Workspace home now gives each teammate distinct equipment and a clearer working posture. More of the office fits above the fold on small screens. In the 390 px browser layout the header shrank from 157 to 55 px, with smaller first-load assets. The existing tour and file tools remain unchanged.
