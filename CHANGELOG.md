@@ -1,3 +1,7 @@
+## G03.9-work.2 · Review file issues at the Saman desk
+
+The comparison shows which file needs attention and keeps its error visible while the other file changes. Conflicting price units are flagged before comparison. Users can return to their inputs, review valid changes and download a report. Choosing another file clears the old download. Processing stays in the browser.
+
 ## G03.9-desk.1 · Direct access to the three office desks
 
 The English and Persian home pages open on the office floor. Select a desk to see its tools, or use the direct links while the scene loads. The original guided tour remains available. We checked keyboard navigation, reduced motion and touch at two viewport sizes in Chromium and WebKit.
