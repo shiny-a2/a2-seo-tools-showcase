@@ -1,3 +1,7 @@
+## G03.8-recovery.1 · Resume an interrupted inventory review
+
+Saman can recover a saved preview after a connection drops. Repeated deliveries reuse the same receipt. If a delivery belongs to another destination, the review stops before saving anything new. We tested interruptions and concurrent requests with synthetic reports and an offline database simulator. This work has not been installed on a live store.
+
 ## G03.8-site.1 · Check the source of a stock report
 
 Saman can now preview a report from a previously configured website extractor in local tests. It checks which office and site each saved run belongs to before reusing a result. Inconsistent records stop the preview. Tests used synthetic data and a stand-in for the trusted office record. Live extraction, store updates and billing remain disconnected.
