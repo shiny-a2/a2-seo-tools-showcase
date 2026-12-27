@@ -1,6 +1,6 @@
 # Catalog content and metadata maintenance
 
-## A2 Workspace · Office and website support
+## A2 Workspace · Three tools for store teams
 
 Studio lighting, a city view and individually equipped desks help distinguish the three roles. Open a desk by selecting a person, a work surface or its label. The view adapts to phone, tablet and desktop layouts and respects reduced motion.
 
@@ -8,9 +8,13 @@ Studio lighting, a city view and individually equipped desks help distinguish th
 
 [Saman’s desk](https://workspace.amiraliyaghouti.com/team/website-support/) compares two UTF-8 CSV files in the browser. Use the same price unit for both and include reference, price and stock columns. Review changed, unknown, disputed and unchanged rows separately. The download includes only confirmed differences. A missing row does not set stock to zero. No file is sent to a store.
 
-### Other role previews
+[Rad’s desk](https://workspace.amiraliyaghouti.com/team/sales-advisor/) looks up a single reference in your file. Leading zeroes matter. A missing, incomplete or duplicate match cannot establish availability.
 
-At Rad’s desk, try two fictional watch references that differ by one letter. An exact match comes with a sample source. A near match or incomplete evidence sends the question to a person for review. The bilingual exercise runs in the browser with sample data, without contacting a store.
+[Arad’s desk](https://workspace.amiraliyaghouti.com/team/pricing-analyst/) compares two files in the same unit. Review large price changes and transitions to or from zero separately. A change from zero has no percentage baseline.
+
+All three desks work in the browser in Persian and English. Choose UTF-8 CSV files with reference, price and stock columns. Results describe the selected files and do not update a store.
+
+### Earlier design studies
 
 Try a question about price, stock, product selection or an exact reference before deciding whether to start a trial. The local demo uses a fictional shop. If a selected skill cannot support the answer, the preview directs the question to human review.
 

@@ -1,3 +1,14 @@
+## Connector 0.1.4 · Selected product reports
+
+The connector now preserves the product identifier, observation time and content revision for selected records while keeping the familiar three-column CSV. Invalid selections stop the whole read. This package passed isolated tests with simulated store data. A local file alone cannot authorize a store connection.
+
+## G03.8-team.1 · Reference lookup and price review
+
+- Open a desk from the bilingual office or the team directory. The office starts loading the scene module earlier to reduce the wait before a desk is usable.
+- Look up one exact reference in a local CSV. Similar references remain separate, and ambiguous entries require review.
+- Compare prices in the same unit across two reports. Review large changes and zero prices before taking action. Changing an input clears the previous result.
+- File processing stays in the browser. The release preserves the existing website support tool and private office boundary.
+
 ## G03.8 · A clearer view of the team
 
 The office now has daylight and evening views, distinct workstations and larger figures on small screens. Touch targets follow the desks as the view changes. Keyboard navigation and the file comparison tool remain available in both languages.
