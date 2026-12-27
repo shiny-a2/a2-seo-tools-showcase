@@ -1,3 +1,7 @@
+## G03.8-preflight.1 · Recheck inventory before acting
+
+Saman can recheck a saved proposal against a newer inventory snapshot without asking for the original report again. Changes to price, quantity or product identity stop the review. The check cannot update a store or authorize a write. We tested the three input paths with synthetic data and an offline transaction simulator.
+
 ## G03.8-recovery.1 · Resume an interrupted inventory review
 
 Saman can recover a saved preview after a connection drops. Repeated deliveries reuse the same receipt. If a delivery belongs to another destination, the review stops before saving anything new. We tested interruptions and concurrent requests with synthetic reports and an offline database simulator. This work has not been installed on a live store.
