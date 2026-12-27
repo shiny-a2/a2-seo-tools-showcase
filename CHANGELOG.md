@@ -1,3 +1,9 @@
+## G03.8 · A clearer view of the team
+
+The office now has daylight and evening views, distinct workstations and larger figures on small screens. Touch targets follow the desks as the view changes. Keyboard navigation and the file comparison tool remain available in both languages.
+
+The separate price review engine completed local testing. It prioritizes large increases, reductions and changes involving zero, and keeps missing or conflicting records out of verified differences. A companion reference lookup distinguishes exact matches, ambiguous data and missing references. These two engines are locally tested and await interface integration. Neither reads live inventory or sets store prices.
+
 ## G03.7 · Open office and file comparison
 
 A lighter bilingual office opens directly on the team. Select an employee or use the keyboard to focus a desk and open its panel. Website Support now processes the visitor’s own price and stock files locally, separates incomplete and duplicate records, and exports reviewed differences.
