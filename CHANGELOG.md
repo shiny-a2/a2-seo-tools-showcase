@@ -1,3 +1,7 @@
+## workspace-logic-g03.8-office-job.2 · Safer recovery of Saman jobs
+
+The local office workflow checks the saved result and its preparation record before displaying a recovered job. In tests, retrying a valid request did not create a second result, and a mismatched record disclosed no total. This release covers the tested logic only.
+
 ## workspace-site-g03.9-motion.3 · Smoother desk selection
 
 On small screens, selecting a desk keeps the office in place as its controls open. The page leads directly to that desk’s action. Reduced motion uses an immediate transition. English and Persian checks covered both themes, keyboard input and touch.
