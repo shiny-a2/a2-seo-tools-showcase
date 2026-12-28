@@ -1,3 +1,7 @@
+## G03.9-homefast.1 · Faster office home
+
+The Persian and English home pages load the existing office scene with five fewer requests. In controlled browser runs, the median time until desk selection improved by 46 to 186 ms across the tested configurations. Checks covered both themes, reduced motion, keyboard navigation and touch emulation. Actual timing depends on the device and network.
+
 ## G03.9-deadline.1 · Server timed previews
 
 A read-only preview can now tell a host how long its results remain current. A backward clock reading invalidates the response. The change passed local comparisons in two isolated offices, including a 5,000-row file. No production connection was enabled.
