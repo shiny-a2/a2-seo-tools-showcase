@@ -1,3 +1,7 @@
+## G03.9-deadline.1 · Server timed previews
+
+A read-only preview can now tell a host how long its results remain current. A backward clock reading invalidates the response. The change passed local comparisons in two isolated offices, including a 5,000-row file. No production connection was enabled.
+
 ## G03.9-private-desk.4 · Keep file work and skill estimates at one desk
 
 The isolated Saman desk brings file work and estimates together. Changing the selected office clears the old file result, including after reattaching a panel. File actions remain locked until a verified service connection is available.
