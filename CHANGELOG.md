@@ -1,3 +1,7 @@
+## workspace-site-g03.9-lines.1 · Find the original line in Saman
+
+When comparing two standard three-column CSV files, users can expand a short summary to see which file and original line need attention. Multiple issues on one line stay together. The checks run in the browser and keep cell contents out of the diagnostic list. Comparison and export behavior remains unchanged for mapped files and two-column inputs.
+
 ## workspace-logic-g03.9-inputquality.1 · File checks for Saman
 
 The local file inspector flags each affected line once, including duplicate references, missing prices and missing stock. A recorded zero remains valid. Tests covered Persian text and up to 5,000 rows. The inspector only returns line numbers and issue codes. This update covers local validation, ahead of integration into the public interface.
