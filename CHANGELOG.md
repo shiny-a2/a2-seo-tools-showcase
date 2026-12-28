@@ -1,3 +1,7 @@
+## workspace-logic-g03.9-inputquality.1 · File checks for Saman
+
+The local file inspector flags each affected line once, including duplicate references, missing prices and missing stock. A recorded zero remains valid. Tests covered Persian text and up to 5,000 rows. The inspector only returns line numbers and issue codes. This update covers local validation, ahead of integration into the public interface.
+
 ## workspace-logic-g03.8-office-job.2 · Safer recovery of Saman jobs
 
 The local office workflow checks the saved result and its preparation record before displaying a recovered job. In tests, retrying a valid request did not create a second result, and a mismatched record disclosed no total. This release covers the tested logic only.
