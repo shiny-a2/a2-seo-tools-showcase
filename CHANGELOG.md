@@ -1,3 +1,7 @@
+## G03.9-private-desk.4 · Keep file work and skill estimates at one desk
+
+The isolated Saman desk brings file work and estimates together. Changing the selected office clears the old file result, including after reattaching a panel. File actions remain locked until a verified service connection is available.
+
 ## G03.9-fast.1 · Shorten the directory loading path
 
 The Persian and English team pages need four fewer initial requests in controlled browser tests. The search, desk links and existing role descriptions stay the same. Actual load time varies by network.
