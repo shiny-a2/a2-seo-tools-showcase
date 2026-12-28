@@ -1,3 +1,7 @@
+## G03.9-find.1 · Find people and roles in the directory
+
+Search the existing directory in Persian or English without sending queries to a server. Three working desks remain accessible during filtering. Clearing the search restores the previous department view.
+
 ## G03.9-wpview.2 · Verify preview evidence before showing changes
 
 Saman checks current authorization and the original comparison before returning a read-only summary. Verified with synthetic stores in isolation. No live store is connected.
