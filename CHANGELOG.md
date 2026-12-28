@@ -1,3 +1,7 @@
+## G03.9-wpview.2 · Verify preview evidence before showing changes
+
+Saman checks current authorization and the original comparison before returning a read-only summary. Verified with synthetic stores in isolation. No live store is connected.
+
 ## G03.9-report.1 · Review a large comparison in a compact report
 
 The isolated English and Persian report keeps at most 20 changes on screen at once, preserves references with leading zeros and clears expired results. Verified in two browser engines with synthetic data. Live office integration is pending.
