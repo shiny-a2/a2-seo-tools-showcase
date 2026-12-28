@@ -1,3 +1,7 @@
+## G03.9-fast.1 · Shorten the directory loading path
+
+The Persian and English team pages need four fewer initial requests in controlled browser tests. The search, desk links and existing role descriptions stay the same. Actual load time varies by network.
+
 ## G03.9-find.1 · Find people and roles in the directory
 
 Search the existing directory in Persian or English without sending queries to a server. Three working desks remain accessible during filtering. Clearing the search restores the previous department view.
