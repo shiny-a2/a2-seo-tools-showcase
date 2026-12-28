@@ -1,3 +1,7 @@
+## G03.9-report.1 · Review a large comparison in a compact report
+
+The isolated English and Persian report keeps at most 20 changes on screen at once, preserves references with leading zeros and clears expired results. Verified in two browser engines with synthetic data. Live office integration is pending.
+
 ## G03.9-guide.2 · Clarify supported CSV headers on the team page
 
 The English and Persian file guides now include exact CSV headers for price and stock comparisons. Two-column files can use either order, even when the exports differ.
