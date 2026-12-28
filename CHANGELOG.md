@@ -1,3 +1,7 @@
+## workspace-site-g03.9-motion.3 · Smoother desk selection
+
+On small screens, selecting a desk keeps the office in place as its controls open. The page leads directly to that desk’s action. Reduced motion uses an immediate transition. English and Persian checks covered both themes, keyboard input and touch.
+
 ## workspace-logic-g03.9-recheck.1 · Recheck stored comparison results at read time
 
 Saman now rechecks the available evidence when a manager reads a saved comparison. In local tests, expired and withdrawn previews stopped showing as current. These checks used synthetic records and did not write to a storefront.
