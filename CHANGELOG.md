@@ -1,3 +1,7 @@
+## G03.9-report-host.2 · Scoped report previews
+
+The Saman desk keeps a single read-only preview tied to the selected workspace. It checks the response on arrival and clears expired or cancelled results. Tests in two languages covered 5,000 synthetic rows and verified that later changes cannot alter the preview. The feature remains isolated from live stores.
+
 ## G03.9-homefast.1 · Faster office home
 
 The Persian and English home pages load the existing office scene with five fewer requests. In controlled browser runs, the median time until desk selection improved by 46 to 186 ms across the tested configurations. Checks covered both themes, reduced motion, keyboard navigation and touch emulation. Actual timing depends on the device and network.
