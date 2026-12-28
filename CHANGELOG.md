@@ -1,3 +1,7 @@
+## G03.9-report-focus.1 · Stock review filter
+
+Managers can narrow a read-only report to products whose proposed stock falls from a positive quantity to zero. Reference search and pagination work within this selection while the original totals stay visible in the summary. Tested locally in two languages with 5,000 synthetic rows. No live stock or store was changed.
+
 ## G03.9-report-host.2 · Scoped report previews
 
 The Saman desk keeps a single read-only preview tied to the selected workspace. It checks the response on arrival and clears expired or cancelled results. Tests in two languages covered 5,000 synthetic rows and verified that later changes cannot alter the preview. The feature remains isolated from live stores.
