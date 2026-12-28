@@ -1,3 +1,7 @@
+## G03.9-guide.2 · Clarify supported CSV headers on the team page
+
+The English and Persian file guides now include exact CSV headers for price and stock comparisons. Two-column files can use either order, even when the exports differ.
+
 ## G03.9-columns.1 · Allow either column order in Saman comparisons
 
 Saman reads reference and price or stock in either order in each CSV. Explicit Persian and English headers remove the need to rearrange exports. Ambiguous headers are rejected before results can be downloaded.
