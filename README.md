@@ -16,13 +16,13 @@ All three desks work in the browser in Persian and English. Choose UTF-8 CSV fil
 
 ### Studio 53 · Office desks and Saman’s file comparison
 
-Choose Rad, Saman or Arad from the Workspace home page to open their tools. When you return with the browser’s Back button, the same desk and tool link return. Escape closes the desk. Your chosen appearance stays in place as you move between the room and the tools.
+Choose Rad, Saman or Arad from the Workspace home page to open their tools. When you return with the browser’s Back button, the same desk and tool link return. Escape closes the desk. When you return to the Workspace home page, it restores the appearance you selected there.
 
 At Saman’s desk, ask in Persian or English to compare prices, stock, or both across two CSV files. The comparison runs in your browser. Review the original line numbers where needed and download the confirmed changes.
 
 #### استودیو ۵۳ · میزهای Workspace و مقایسهٔ فایل سامان
 
-از صفحهٔ دفتر، میز راد، سامان یا آراد را باز کنید. دکمهٔ بازگشت مرورگر شما را به همان میز و پیوند ابزار برمی‌گرداند. با Escape میز بسته می‌شود و پوستهٔ انتخابی هنگام رفت‌وبرگشت حفظ می‌شود.
+از صفحهٔ دفتر، میز راد، سامان یا آراد را باز کنید. دکمهٔ بازگشت مرورگر شما را به همان میز و پیوند ابزار برمی‌گرداند. با Escape میز بسته می‌شود. وقتی به صفحهٔ خانهٔ Workspace برمی‌گردید، همان پوسته‌ای را می‌بینید که در خانه انتخاب کرده بودید.
 
 در میز سامان به فارسی یا انگلیسی درخواست مقایسهٔ قیمت، موجودی یا هر دو را بنویسید. دو فایل CSV در مرورگر مقایسه می‌شوند. می‌توانید سطرهای نیازمند بررسی را پیدا کنید و تغییرات قطعی را دانلود کنید.
 

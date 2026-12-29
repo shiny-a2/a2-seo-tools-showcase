@@ -1,6 +1,6 @@
 ## workspace-site-g03.9-studio.53 · Explore the office and start a file comparison
 
-The public office gives Rad, Saman and Arad distinct desks. Browser history returns visitors to the same desk, and the chosen appearance stays consistent after closing a desk. Saman’s built-in guide starts a CSV comparison from a short Persian or English request. Files stay in the browser, with original line details for standard three-column files and a download of confirmed changes.
+The public office gives Rad, Saman and Arad distinct desks. Browser history returns visitors to the same desk, and the home page restores its selected appearance when visitors return to it. Saman’s built-in guide starts a CSV comparison from a short Persian or English request. Files stay in the browser, with original line details for standard three-column files and a download of confirmed changes.
 
 ## workspace-site-g03.9-lines.1 · Find the original line in Saman
 
