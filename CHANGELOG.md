@@ -1,3 +1,7 @@
+## workspace-site-g03.9-studio.53 · Explore the office and start a file comparison
+
+The public office gives Rad, Saman and Arad distinct desks. Browser history returns visitors to the same desk, and the chosen appearance stays consistent after closing a desk. Saman’s built-in guide starts a CSV comparison from a short Persian or English request. Files stay in the browser, with original line details for standard three-column files and a download of confirmed changes.
+
 ## workspace-site-g03.9-lines.1 · Find the original line in Saman
 
 When comparing two standard three-column CSV files, users can expand a short summary to see which file and original line need attention. Multiple issues on one line stay together. The checks run in the browser and keep cell contents out of the diagnostic list. Comparison and export behavior remains unchanged for mapped files and two-column inputs.
