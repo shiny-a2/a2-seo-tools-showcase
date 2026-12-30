@@ -1,3 +1,7 @@
+## workspace-site-g03.9-office.56.5 · Keep the selected appearance when opening a tool
+
+The updated mobile layout brings the three desks into view earlier. In supported browsers a visitor can choose light or dark on the home page and keep it when opening a tool in the same tab, even with referrer information disabled. Direct visits and browsers that lack the Navigation API fall back to the device setting.
+
 ## workspace-site-g03.9-studio.53 · Explore the office and start a file comparison
 
 The public office gives Rad, Saman and Arad distinct desks. Browser history returns visitors to the same desk, and the home page restores its selected appearance when visitors return to it. Saman’s built-in guide starts a CSV comparison from a short Persian or English request. Files stay in the browser, with original line details for standard three-column files and a download of confirmed changes.

@@ -14,6 +14,10 @@ For faster access, use the [desk overview](https://workspace.amiraliyaghouti.com
 
 All three desks work in the browser in Persian and English. Choose UTF-8 CSV files with reference, price and stock columns. Results describe the selected files and do not update a store.
 
+### Office 56.5 · Light and dark appearance across three desks
+
+Workspace can carry your selected light or dark appearance when you open a desk from the office or return through Office overview. If a desk page fails to load its appearance and you open the same address again, it follows your system appearance. Saman’s link still opens at the same place in the chat.
+
 ### Studio 53 · Office desks and Saman’s file comparison
 
 Choose Rad, Saman or Arad from the Workspace home page to open their tools. When you return with the browser’s Back button, the same desk and tool link return. Escape closes the desk. When you return to the Workspace home page, it restores the appearance you selected there.
