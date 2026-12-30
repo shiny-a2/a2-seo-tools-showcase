@@ -2,9 +2,9 @@
 
 ## A2 Workspace · Three tools for store teams
 
-[Start the office tour](https://workspace.amiraliyaghouti.com/) or [open it in Persian](https://workspace.amiraliyaghouti.com/fa/). Scroll from reception to the team. Pause the camera or jump to services to open a tool. A reading layout keeps those links available with reduced motion or without 3D rendering.
+[Open the office](https://workspace.amiraliyaghouti.com/) or [use the Persian version](https://workspace.amiraliyaghouti.com/fa/). On a phone held sideways, the room and its three tools fit side by side. Tap a desk or use the keyboard to choose a teammate. Escape closes the panel and returns focus to the desk.
 
-For faster access, use the [desk overview](https://workspace.amiraliyaghouti.com/overview/) or [Persian desk overview](https://workspace.amiraliyaghouti.com/fa/overview/). Choose a person, a work surface or its label. Escape returns to the full room.
+The [guided tour](https://workspace.amiraliyaghouti.com/tour/) and [Persian tour](https://workspace.amiraliyaghouti.com/fa/tour/) are also available from the office.
 
 [Saman’s desk](https://workspace.amiraliyaghouti.com/team/website-support/) compares two UTF-8 CSV files in the browser. Use the same price unit for both and include reference, price and stock columns. Review changed, unknown, disputed and unchanged rows separately. The download includes only confirmed differences. A missing row does not set stock to zero. No file is sent to a store.
 

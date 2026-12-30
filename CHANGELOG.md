@@ -1,3 +1,7 @@
+## workspace-site-g03.9-office.57 · Reach every desk on a phone held sideways
+
+The room and tool shortcuts now share the first screen on short landscape displays. Visitors can pick any of the three desks without scrolling first. The portrait and desktop layouts stay the same. We checked both languages with touch and keyboard controls in Chromium and WebKit.
+
 ## workspace-site-g03.9-office.56.5 · Keep the selected appearance when opening a tool
 
 The updated mobile layout brings the three desks into view earlier. In supported browsers a visitor can choose light or dark on the home page and keep it when opening a tool in the same tab, even with referrer information disabled. Direct visits and browsers that lack the Navigation API fall back to the device setting.
