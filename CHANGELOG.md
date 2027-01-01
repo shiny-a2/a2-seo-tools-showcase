@@ -1,3 +1,9 @@
+## workspace-site-g03.9-skill.43.1 · Control a comparison while files are loading
+
+- Continue uses the visible selection when both reports are attached. This removes a repeated choice in Persian and English.
+- Stopping the comparison during a file read prevents a late result or download. A later request can reuse the selected files and units.
+- Tested cancellation during either read and verified the CSV from a new comparison with a leading-zero reference and a stock change to zero.
+
 ## workspace-site-g03.9-office.57 · Reach every desk on a phone held sideways
 
 The room and tool shortcuts now share the first screen on short landscape displays. Visitors can pick any of the three desks without scrolling first. The portrait and desktop layouts stay the same. We checked both languages with touch and keyboard controls in Chromium and WebKit.
